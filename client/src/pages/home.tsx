@@ -69,30 +69,30 @@ export default function Home() {
       </section>
 
       {/* Problems Section - Green Background */}
-      <section className="py-12 lg:py-16 px-6 lg:px-8 bg-[#D4F53A]">
+      <section className="py-10 lg:py-12 px-6 lg:px-8 bg-[#D4F53A]">
         <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+          <div className="grid lg:grid-cols-[1fr_1.2fr] gap-6 lg:gap-10 items-center">
             {/* Left Column - Main Text */}
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#1A2B1F] leading-tight mb-6">
-                Já investiu muito<br />
-                em campanhas<br />
-                <span className="text-[#4A7C4E]">que não deram</span><br />
-                <span className="text-[#4A7C4E]">resultados?</span>
+              <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#1A2B1F] leading-[1.15] mb-4">
+                <span className="italic">Já investiu muito</span><br />
+                <span className="italic">em campanhas</span><br />
+                <span className="text-[#4A7C4E] italic">que não deram</span><br />
+                <span className="text-[#4A7C4E] italic">resultados?</span>
               </h2>
               
-              <p className="text-base lg:text-lg text-[#1A2B1F] leading-relaxed">
+              <p className="text-sm lg:text-base text-[#1A2B1F] leading-relaxed max-w-[320px]">
                 Se você já investiu em campanhas online e não viu retorno, sabe como isso é frustrante. Muitos negócios{" "}
                 <span className="underline decoration-[#1A2B1F] underline-offset-2">enfrentam os mesmos desafios...</span>
               </p>
             </div>
             
             {/* Right Column - Card with bullet points */}
-            <div className="bg-[#E6EAEB]/80 rounded-xl p-6 lg:p-8">
-              <ul className="space-y-4 text-[#1A2B1F] text-sm lg:text-base">
+            <div className="bg-[#D5E3E5] rounded-lg p-5 lg:p-6">
+              <ul className="space-y-3 text-[#1A2B1F] text-sm">
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
-                  <span>Chegada de pessoas curiosas <span className="font-semibold">que nunca fecham.</span></span>
+                  <span>Chegada de pessoas curiosas<br /><span className="font-semibold">que nunca fecham.</span></span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
@@ -100,11 +100,11 @@ export default function Home() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
-                  <span><span className="font-semibold">Pessoas que buscam por soluções que você não oferece.</span></span>
+                  <span><span className="font-semibold">Pessoas que buscam por<br />soluções que você não oferece.</span></span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
-                  <span><span className="font-semibold">Fornecedores que gastam a verba do seu anúncio para te prospectar.</span></span>
+                  <span><span className="font-semibold">Fornecedores que gastam a verba<br />do seu anúncio para te prospectar.</span></span>
                 </li>
               </ul>
             </div>
