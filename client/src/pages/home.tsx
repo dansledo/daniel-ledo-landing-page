@@ -329,17 +329,18 @@ export default function Home() {
       {/* Testimonials Section */}
       <section className="pt-12 pb-20 px-6 lg:px-8 bg-[#E6EAEB]">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-4">
-            <p className="text-sm text-[#1A2B1F]/60 mb-2">Como eu sempre digo:</p>
-            <p className="text-lg font-semibold text-[#1A2B1F] italic">
+          <div className="text-left mb-12">
+            <p className="text-lg lg:text-xl text-[#1A2B1F] mb-1 italic">
+              Como eu sempre digo:
+            </p>
+            <p className="text-xl lg:text-2xl text-[#1A2B1F] italic mb-6">
               "Quem anuncia não fica sem cliente"
             </p>
+            <h2 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#1A2B1F] leading-tight">
+              Veja a opinião de quem<br />
+              já provou isso na prática
+            </h2>
           </div>
-          
-          <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-[#1A2B1F] text-center mb-16">
-            Veja a opinião de quem<br />
-            já provou isso na prática
-          </h2>
           
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* Testimonial 1 */}
