@@ -274,8 +274,49 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Section Divider - Curved Transition with Arrow Button */}
+      <div className="relative h-[120px] overflow-visible">
+        {/* Top part - dark background continuation */}
+        <div className="absolute inset-x-0 top-0 h-[60px] bg-[#0D1810]"></div>
+        
+        {/* Bottom part - light background */}
+        <div className="absolute inset-x-0 bottom-0 h-[60px] bg-[#E6EAEB]"></div>
+        
+        {/* Curved SVG divider */}
+        <svg 
+          className="absolute inset-0 w-full h-full" 
+          viewBox="0 0 1440 120" 
+          preserveAspectRatio="none"
+          fill="none"
+        >
+          {/* Dark background top */}
+          <rect x="0" y="0" width="1440" height="60" fill="#0D1810"/>
+          
+          {/* Light background with convex curve going up */}
+          <path 
+            d="M0 120 L0 60 Q720 0 1440 60 L1440 120 Z" 
+            fill="#E6EAEB"
+          />
+        </svg>
+        
+        {/* Circular button with arrow - centered on the curve */}
+        <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
+          <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-transparent flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path 
+                d="M10 4L10 16M10 16L5 11M10 16L15 11" 
+                stroke="#1A2B1F" 
+                strokeWidth="2" 
+                strokeLinecap="round" 
+                strokeLinejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
       {/* Testimonials Section */}
-      <section className="py-20 px-6 lg:px-8 bg-[#F5F5F0]">
+      <section className="pt-12 pb-20 px-6 lg:px-8 bg-[#E6EAEB]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-4">
             <p className="text-sm text-[#1A2B1F]/60 mb-2">Como eu sempre digo:</p>
@@ -291,7 +332,7 @@ export default function Home() {
           
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* Testimonial 1 */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg border border-[#1A2B1F]/5">
+            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#1A2B1F]/5">
               <div className="flex items-center gap-4 mb-6">
                 <div 
                   className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
@@ -318,7 +359,7 @@ export default function Home() {
             </div>
             
             {/* Testimonial 2 */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg border border-[#1A2B1F]/5">
+            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#1A2B1F]/5">
               <div className="flex items-center gap-4 mb-6">
                 <div 
                   className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
