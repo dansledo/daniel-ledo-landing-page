@@ -89,7 +89,7 @@ export default function Home() {
       {/* Problems Section - Green Background */}
       <section className="py-8 lg:py-10 px-6 lg:px-16 xl:px-20 bg-[#D4F53A]">
         <div className="max-w-6xl mx-auto">
-          <div className="flex flex-col lg:flex-row gap-6 lg:gap-12 items-start lg:items-center justify-between">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
             {/* Left Column - Main Text */}
             <div className="flex-shrink-0">
               <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#1A2B1F] leading-[1.15] mb-4">
