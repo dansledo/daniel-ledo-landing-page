@@ -305,7 +305,7 @@ export default function Home() {
         >
           <rect x="0" y="0" width="400" height="50" fill="#0D1810"/>
           <path 
-            d="M0 100 L0 50 L50 50 Q60 50 65 42 Q72 25 90 25 Q108 25 115 42 Q120 50 130 50 L400 50 L400 100 Z" 
+            d="M0 100 L0 50 L40 50 Q52 50 58 40 Q68 18 90 18 Q112 18 122 40 Q128 50 140 50 L400 50 L400 100 Z" 
             fill="#E6EAEB"
           />
         </svg>
