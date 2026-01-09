@@ -274,24 +274,40 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Curved Arrow Transition */}
-      <section className="relative bg-[#E8EBE5] pt-16 pb-8">
-        {/* Arrow icon at top center */}
-        <div className="absolute -top-8 left-1/2 transform -translate-x-1/2">
-          <div className="w-16 h-16 rounded-full bg-[#E8EBE5] flex items-center justify-center border-4 border-[#0D1810]">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A2B1F" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+      {/* Curved Transition with Arrow */}
+      <section className="relative bg-[#E8EBE5]">
+        {/* SVG Wave transition */}
+        <div className="absolute top-0 left-0 w-full overflow-hidden" style={{ transform: 'translateY(-100%)' }}>
+          <svg 
+            viewBox="0 0 1440 80" 
+            fill="none" 
+            xmlns="http://www.w3.org/2000/svg"
+            className="w-full h-20"
+            preserveAspectRatio="none"
+          >
+            <path 
+              d="M0 80L0 40C0 40 80 80 200 80L1440 80L1440 80L0 80Z" 
+              fill="#E8EBE5"
+            />
+          </svg>
+        </div>
+        
+        {/* Arrow icon positioned on the curve */}
+        <div className="absolute -top-8 left-[140px] lg:left-[180px]">
+          <div className="w-14 h-14 rounded-full bg-[#E8EBE5] flex items-center justify-center border-[3px] border-[#1A2B1F]">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A2B1F" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M12 5v14M19 12l-7 7-7-7"/>
             </svg>
           </div>
         </div>
         
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 pt-8">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-8">
           {/* Left aligned text */}
-          <div className="max-w-2xl">
+          <div className="max-w-xl">
             <p className="text-base text-[#1A2B1F]/70 italic mb-1">
               Como eu sempre digo:
             </p>
-            <p className="text-xl lg:text-2xl font-semibold text-[#1A2B1F] italic mb-6">
+            <p className="text-xl lg:text-2xl font-medium text-[#1A2B1F] italic mb-6">
               "Quem anuncia não fica sem cliente"
             </p>
             
