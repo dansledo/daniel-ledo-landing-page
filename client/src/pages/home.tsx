@@ -274,59 +274,45 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section Divider - Straight line with bubble around circle */}
-      <div className="relative h-[80px] overflow-visible">
+      {/* Section Divider - Straight line with small bubble around circle */}
+      <div className="relative h-[100px] overflow-visible">
         {/* Top part - dark background */}
-        <div className="absolute inset-x-0 top-0 h-[40px] bg-[#0D1810]"></div>
+        <div className="absolute inset-x-0 top-0 h-[50px] bg-[#0D1810]"></div>
         
         {/* Bottom part - light background */}
-        <div className="absolute inset-x-0 bottom-0 h-[40px] bg-[#E6EAEB]"></div>
+        <div className="absolute inset-x-0 bottom-0 h-[50px] bg-[#E6EAEB]"></div>
         
-        {/* Container for both SVG and button aligned together */}
-        <div className="absolute inset-x-0 top-0 h-full max-w-4xl mx-auto px-6 lg:px-8">
-          {/* SVG bubble - perfect semicircle around the button */}
-          <svg 
-            className="absolute h-full" 
-            width="120"
-            height="80"
-            viewBox="0 0 120 80" 
-            fill="none"
-            style={{ left: '0', marginLeft: '-4px' }}
-          >
-            {/* Dark background top */}
-            <rect x="0" y="0" width="120" height="40" fill="#0D1810"/>
-            {/* Light background bottom */}
-            <rect x="0" y="40" width="120" height="40" fill="#E6EAEB"/>
-            {/* Semicircle cutout from dark into light - uniform padding around 56px circle */}
-            <circle cx="60" cy="40" r="48" fill="#E6EAEB"/>
-          </svg>
-          
-          {/* Circular button with arrow - centered in the semicircle */}
-          <div className="absolute z-10" style={{ top: '12px', left: '32px' }}>
-            <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                <path 
-                  d="M10 4L10 16M10 16L5 11M10 16L15 11" 
-                  stroke="#1A2B1F" 
-                  strokeWidth="2" 
-                  strokeLinecap="round" 
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </div>
-          </div>
-        </div>
-        
-        {/* Full width backgrounds for areas outside the bubble */}
+        {/* SVG divider - straight with small bump in center */}
         <svg 
-          className="absolute inset-0 w-full h-full -z-10" 
-          viewBox="0 0 1440 80" 
+          className="absolute inset-0 w-full h-full" 
+          viewBox="0 0 1440 100" 
           preserveAspectRatio="none"
           fill="none"
         >
-          <rect x="0" y="0" width="1440" height="40" fill="#0D1810"/>
-          <rect x="0" y="40" width="1440" height="40" fill="#E6EAEB"/>
+          {/* Dark background top half */}
+          <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
+          
+          {/* Light background with smooth rounded bump */}
+          <path 
+            d="M0 100 L0 50 L620 50 Q650 50 660 35 Q680 5 720 5 Q760 5 780 35 Q790 50 820 50 L1440 50 L1440 100 Z" 
+            fill="#E6EAEB"
+          />
         </svg>
+        
+        {/* Circular button with arrow - centered in the bump */}
+        <div className="absolute left-1/2 top-[25px] -translate-x-1/2 z-10">
+          <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path 
+                d="M10 4L10 16M10 16L5 11M10 16L15 11" 
+                stroke="#1A2B1F" 
+                strokeWidth="2" 
+                strokeLinecap="round" 
+                strokeLinejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
       </div>
 
       {/* Testimonials Section */}
