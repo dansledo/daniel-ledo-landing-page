@@ -458,49 +458,39 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-6 lg:px-8 bg-[#F5F5F0]">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <section className="py-16 lg:py-20 px-6 lg:px-8 bg-[#E6EAEB]">
+        <div className="max-w-6xl mx-auto">
+          {/* Top row - Title and description */}
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 mb-8">
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-[#1A2B1F] leading-tight mb-8">
-                Pronto para vender mais todos os dias com anúncios online?
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#1A2B1F] leading-tight">
+                Pronto para vender<br />
+                mais todos os dias<br />
+                com anúncios online?
               </h2>
-              
-              <button 
-                data-testid="button-cta-main"
-                className="inline-flex items-center gap-3 bg-[#D4F53A] text-[#1A2B1F] px-10 py-5 rounded-full font-bold text-xl hover:bg-[#C4E52A] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
-              >
-                Agora é ganhar ou ganhar!
-                <ArrowRight className="w-6 h-6" />
-              </button>
             </div>
             
-            <div className="space-y-6">
-              <p className="text-lg text-[#1A2B1F]/70">
-                A partir de agora você pode ter campanhas otimizadas, segmentação precisa e resultados reais para o seu negócio.
+            <div className="flex items-center">
+              <p className="text-base lg:text-lg text-[#1A2B1F]/80 italic leading-relaxed">
+                A partir de agora você pode ter campanhas otimizadas, leads qualificados, mais vendas e tranquilidade, cada real investido direcionado para onde traz retorno, sem desperdício.
               </p>
+            </div>
+          </div>
+          
+          {/* Bottom row - Dark CTA card */}
+          <div className="bg-[#1A2B1F] rounded-2xl lg:rounded-3xl p-8 lg:p-12">
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+              <div>
+                <h3 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#D4F53A] leading-tight">
+                  Agora é ganhar<br />
+                  <span className="italic">ou ganhar!</span>
+                </h3>
+              </div>
               
-              <div className="space-y-4">
-                <div className="flex items-center gap-3">
-                  <div className="w-6 h-6 rounded-full bg-[#D4F53A] flex items-center justify-center">
-                    <Check className="w-4 h-4 text-[#1A2B1F]" />
-                  </div>
-                  <span className="text-[#1A2B1F]">Chega de cifras misteriosas.</span>
-                </div>
-                
-                <div className="flex items-center gap-3">
-                  <div className="w-6 h-6 rounded-full bg-[#D4F53A] flex items-center justify-center">
-                    <Check className="w-4 h-4 text-[#1A2B1F]" />
-                  </div>
-                  <span className="text-[#1A2B1F]">Chega de resultados, campanhas promissoras.</span>
-                </div>
-                
-                <div className="flex items-center gap-3">
-                  <div className="w-6 h-6 rounded-full bg-[#D4F53A] flex items-center justify-center">
-                    <Check className="w-4 h-4 text-[#1A2B1F]" />
-                  </div>
-                  <span className="text-[#1A2B1F]">Chega de investir errado.</span>
-                </div>
+              <div>
+                <p className="text-white/90 text-base lg:text-lg leading-relaxed">
+                  Chega de cliques irrelevantes, tempo perdido tentando aprender sozinho, campanhas sem estratégia e resultados incertos.
+                </p>
               </div>
             </div>
           </div>
