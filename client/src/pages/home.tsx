@@ -292,9 +292,9 @@ export default function Home() {
           {/* Dark background top half */}
           <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
           
-          {/* Light background with small central bump */}
+          {/* Light background with smooth rounded bump */}
           <path 
-            d="M0 100 L0 50 L660 50 C660 50 670 10 720 10 C770 10 780 50 780 50 L1440 50 L1440 100 Z" 
+            d="M0 100 L0 50 L620 50 Q650 50 660 35 Q680 5 720 5 Q760 5 780 35 Q790 50 820 50 L1440 50 L1440 100 Z" 
             fill="#E6EAEB"
           />
         </svg>
