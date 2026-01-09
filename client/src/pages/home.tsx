@@ -401,56 +401,54 @@ export default function Home() {
       </section>
 
       {/* About Daniel Section */}
-      <section className="py-20 px-6 lg:px-8 bg-[#F5F5F0]">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            {/* Photo */}
-            <div className="flex justify-center lg:justify-start">
-              <div 
-                className="w-[350px] h-[450px] lg:w-[400px] lg:h-[500px] bg-[#1A2B1F]/10 rounded-3xl flex items-center justify-center"
-                data-testid="img-daniel-about"
-              >
-                <span className="text-[#1A2B1F]/40 text-center px-8">
-                  [Foto do Daniel Ledo]
-                </span>
-              </div>
-            </div>
-            
-            {/* Content */}
-            <div>
-              <p className="text-sm font-semibold text-[#1A2B1F]/60 mb-4 uppercase tracking-wider">
-                SOBRE
+      <section className="py-16 lg:py-20 px-6 lg:px-8 bg-[#E6EAEB]">
+        <div className="max-w-6xl mx-auto">
+          {/* Title */}
+          <div className="mb-8 lg:mb-12">
+            <p className="text-2xl lg:text-3xl text-[#1A2B1F] italic mb-2">
+              Quem é
+            </p>
+            <h2 className="text-5xl lg:text-6xl xl:text-7xl font-extrabold text-[#1A2B1F] tracking-tight">
+              Daniel Ledo?
+            </h2>
+          </div>
+          
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
+            {/* Left - Text Content */}
+            <div className="space-y-6 text-[#1A2B1F]">
+              <p className="text-base lg:text-lg leading-relaxed">
+                <span className="font-semibold">Prazer, eu sou o Daniel Ledo. Tenho 27 anos, sou de São Paulo e trabalho como gestor de tráfego especializado em Google Ads e Meta Ads.</span> Ao longo da minha trajetória já investi mais de 10 milhões de reais em tráfego pago.
               </p>
               
-              <h2 className="text-4xl lg:text-5xl xl:text-6xl font-bold text-[#1A2B1F] mb-8">
-                Quem é<br />
-                <span className="text-[#D4F53A]">Daniel Ledo?</span>
-              </h2>
+              <p className="text-base lg:text-lg leading-relaxed">
+                Entrei no mundo do tráfego pago quando percebi que poderia transformar a realidade de negócios através da minha profissão.
+              </p>
               
-              <div className="space-y-4 text-lg text-[#1A2B1F]/70">
-                <p>
-                  Prazer, me eu o Daniel Ledo. Tenho 27 anos, sou natural de São Paulo, especialista em tráfego pago e marketing digital. Já gerenciei mais de 2,5 milhões de reais em tráfego pago.
-                </p>
-                
-                <p>
-                  E não me restrinjo ao tráfego pago. Sou formado em Marketing e especialista em vendas. Meu objetivo é entender o seu negócio e seus clientes para criar uma estratégia assertiva.
-                </p>
-                
-                <p>
-                  Nos últimos 6 anos tenho feito daquilo que parecia impossível para muitos empresários algo simples. Por isso me chamam de especialista.
-                </p>
-                
-                <p>
-                  Hoje estou aqui para fazer o mesmo por você. Estou à sua disposição para você conhecer meu trabalho ou tirar qualquer dúvida.
-                </p>
+              <p className="text-base lg:text-lg leading-relaxed">
+                Nos últimos 5 anos tenho feito exatamente isso, ajudando empreendedores a gerar leads qualificados, aumentar faturamento e usar cada real do jeito certo.
+              </p>
+              
+              <p className="text-base lg:text-lg leading-relaxed">
+                No meu método de trabalho priorizo ética, transparência e excelência. Meu objetivo é que você se sinta seguro, saiba onde seu dinheiro está indo e tenha resultados consistentes, com campanhas planejadas para crescer e manter seu ROI sempre no positivo.
+              </p>
+            </div>
+            
+            {/* Right - Photo and Button */}
+            <div className="flex flex-col items-center lg:items-end">
+              <div 
+                className="w-full max-w-[380px] h-[400px] lg:h-[450px] bg-[#D4F53A] rounded-sm flex items-end justify-center overflow-hidden"
+                data-testid="img-daniel-about"
+              >
+                <span className="text-[#1A2B1F]/40 text-center px-8 mb-20">
+                  [Foto do Daniel Ledo]
+                </span>
               </div>
               
               <button 
                 data-testid="button-contact-about"
-                className="mt-8 inline-flex items-center gap-3 bg-[#1A2B1F] text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-[#2A3B2F] transition-all duration-300"
+                className="mt-6 w-full max-w-[380px] bg-[#D4F53A] border-2 border-[#1A2B1F] text-[#1A2B1F] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
               >
                 ENTRAR EM CONTATO
-                <ArrowRight className="w-5 h-5" />
               </button>
             </div>
           </div>
