@@ -165,89 +165,112 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Not Invest Section - Green Background */}
-      <section className="py-20 px-6 lg:px-8 bg-[#D4F53A] relative overflow-hidden">
+      {/* Why Not Invest Section - Dark Background with Neon Icons */}
+      <section className="py-20 px-6 lg:px-8 bg-[#0D1810] relative overflow-hidden">
+        {/* Subtle grid pattern overlay */}
+        <div 
+          className="absolute inset-0 opacity-20"
+          style={{
+            backgroundImage: 'linear-gradient(rgba(212, 245, 58, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(212, 245, 58, 0.03) 1px, transparent 1px)',
+            backgroundSize: '50px 50px'
+          }}
+        />
+        
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
-            {/* Left Column */}
+            {/* Left Column - Text */}
             <div>
-              <p className="text-sm font-semibold text-[#1A2B1F]/60 mb-4 uppercase tracking-wider">
-                GESTÃO DE TRÁFEGO PAGO
-              </p>
-              
-              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-[#1A2B1F] leading-tight mb-6">
-                Por que não investir em{" "}
-                <span className="underline decoration-[#1A2B1F] decoration-2 underline-offset-4">
-                  gestão de tráfego inteligente
-                </span>
+              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white leading-tight mb-4">
+                Por que não<br />
+                investir em gestão<br />
+                de tráfego inteligente
               </h2>
               
-              <p className="text-lg text-[#1A2B1F]/80 mb-8">
-                Você não precisa mais desperdiçar dinheiro e tempo tentando sozinho. Eu cuido de tudo para você, criando estratégias personalizadas com foco em vendas reais. Se a sua empresa ainda não tem tráfego ativo, você está perdendo oportunidades e ficando para trás.
+              <p className="text-xl text-[#D4F53A] italic mb-8">
+                e ver seu negócio crescer<br />
+                sem desperdiçar dinheiro?
               </p>
               
-              {/* Person Image Placeholder */}
-              <div 
-                className="w-[250px] h-[300px] bg-[#1A2B1F]/10 rounded-2xl flex items-center justify-center"
-                data-testid="img-person-placeholder"
-              >
-                <span className="text-[#1A2B1F]/40 text-center px-4">
-                  [Foto profissional]
-                </span>
-              </div>
+              <p className="text-base text-white/70 leading-relaxed max-w-md">
+                Você não precisa mais desperdiçar dinheiro e tempo tentando adivinhar como gerenciar seus anúncios. Eu cuido de cada detalhe das suas campanhas, aplicando visão estratégica e otimizações contínuas para transformar seu investimento em leads qualificados e faturamento real.
+              </p>
             </div>
             
-            {/* Right Column - Comparison Table */}
-            <div className="bg-[#F5F5F0] rounded-3xl p-8 lg:p-10 shadow-xl">
-              <div className="grid grid-cols-3 gap-4 mb-6">
-                <div></div>
-                <div className="text-center">
-                  <span className="font-bold text-[#1A2B1F] text-sm">Com gestão profissional</span>
+            {/* Right Column - Icons Grid */}
+            <div>
+              <div className="grid grid-cols-2 gap-8">
+                {/* Icon 1 - Chart with checkmark */}
+                <div className="flex flex-col items-start">
+                  <div className="mb-4 relative">
+                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
+                      <rect x="4" y="20" width="8" height="28" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <rect x="16" y="12" width="8" height="36" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <rect x="28" y="4" width="8" height="44" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <circle cx="46" cy="10" r="8" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <path d="M42 10L45 13L50 8" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <p className="text-white text-sm leading-relaxed">
+                    <span className="font-semibold">Crio campanhas de alta performance</span> que atraem leads prontos para comprar.
+                  </p>
                 </div>
-                <div className="text-center">
-                  <span className="font-bold text-[#1A2B1F] text-sm">Sem gestão profissional</span>
+                
+                {/* Icon 2 - Money chart */}
+                <div className="flex flex-col items-start">
+                  <div className="mb-4 relative">
+                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
+                      <rect x="4" y="28" width="8" height="20" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <rect x="16" y="20" width="8" height="28" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <rect x="28" y="12" width="8" height="36" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <circle cx="46" cy="12" r="8" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <text x="46" y="16" textAnchor="middle" fill="#D4F53A" fontSize="10" fontWeight="bold">$</text>
+                    </svg>
+                  </div>
+                  <p className="text-white text-sm leading-relaxed">
+                    <span className="font-semibold">Faço seu orçamento render mais,</span> cortando desperdícios e gerando resultados.
+                  </p>
+                </div>
+                
+                {/* Icon 3 - Handshake with dollar */}
+                <div className="flex flex-col items-start">
+                  <div className="mb-4 relative">
+                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
+                      <path d="M8 28C8 28 16 20 24 24C32 28 40 20 48 28" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" fill="none"/>
+                      <path d="M12 32L20 36L28 32L36 36L44 32" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+                      <circle cx="28" cy="16" r="8" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <text x="28" y="20" textAnchor="middle" fill="#D4F53A" fontSize="10" fontWeight="bold">$</text>
+                    </svg>
+                  </div>
+                  <p className="text-white text-sm leading-relaxed">
+                    <span className="font-semibold">Otimizo suas campanhas</span> para aumentar resultados sem perder performance.
+                  </p>
+                </div>
+                
+                {/* Icon 4 - Eye with smile */}
+                <div className="flex flex-col items-start">
+                  <div className="mb-4 relative">
+                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
+                      <ellipse cx="28" cy="28" rx="24" ry="16" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <circle cx="28" cy="28" r="10" stroke="#D4F53A" strokeWidth="2" fill="none"/>
+                      <circle cx="28" cy="28" r="4" fill="#D4F53A"/>
+                      <path d="M20 36C22 40 26 42 28 42C30 42 34 40 36 36" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" fill="none"/>
+                    </svg>
+                  </div>
+                  <p className="text-white text-sm leading-relaxed">
+                    <span className="font-semibold">Gerencio tudo para que você foque no que importa:</span> seu negócio.
+                  </p>
                 </div>
               </div>
               
-              {[
-                "Campanhas otimizadas diariamente",
-                "Segmentação precisa do público",
-                "Análise e relatórios mensais",
-                "Criativos atraentes e testados",
-                "Escala inteligente de investimento",
-                "Leads qualificados todos os dias"
-              ].map((item, index) => (
-                <div key={index} className="grid grid-cols-3 gap-4 py-4 border-b border-[#1A2B1F]/10 last:border-b-0">
-                  <span className="text-[#1A2B1F] text-sm font-medium">{item}</span>
-                  <div className="flex justify-center">
-                    <div className="w-8 h-8 rounded-full bg-[#D4F53A] flex items-center justify-center">
-                      <Check className="w-5 h-5 text-[#1A2B1F]" />
-                    </div>
-                  </div>
-                  <div className="flex justify-center">
-                    <div className="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center">
-                      <X className="w-5 h-5 text-red-500" />
-                    </div>
-                  </div>
-                </div>
-              ))}
-              
+              {/* CTA Button */}
               <button 
-                data-testid="button-contact-table"
-                className="w-full mt-8 bg-[#1A2B1F] text-white py-4 rounded-full font-semibold text-lg hover:bg-[#2A3B2F] transition-all duration-300"
+                data-testid="button-contact-dark"
+                className="mt-12 px-10 py-4 border-2 border-[#D4F53A] text-[#D4F53A] font-bold text-lg rounded-lg hover:bg-[#D4F53A] hover:text-[#0D1810] transition-all duration-300 shadow-[0_0_20px_rgba(212,245,58,0.3)] hover:shadow-[0_0_30px_rgba(212,245,58,0.5)]"
               >
                 ENTRAR EM CONTATO
               </button>
             </div>
           </div>
-        </div>
-        
-        {/* Decorative curved arrow */}
-        <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2">
-          <svg width="120" height="80" viewBox="0 0 120 80" fill="none" className="text-[#1A2B1F]">
-            <path d="M10 70 Q 60 10 110 40" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round"/>
-            <path d="M100 35 L 110 40 L 105 50" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
-          </svg>
         </div>
       </section>
 
