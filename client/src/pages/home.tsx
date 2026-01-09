@@ -18,50 +18,69 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[#F5F5F0]">
       {/* Hero Section */}
-      <section className="relative min-h-[700px] overflow-hidden">
-        {/* Background gradient */}
+      <section className="relative min-h-[600px] lg:min-h-[700px] overflow-hidden">
+        {/* Background gradient - pastel blue/green/yellow */}
         <div 
           className="absolute inset-0"
           style={{
-            background: 'linear-gradient(135deg, #D4F53A 0%, #E2F77A 30%, #F0F5C0 60%, #F5F5F0 100%)'
+            background: 'linear-gradient(135deg, #C5D8E8 0%, #D0E4D8 25%, #E8EED0 50%, #E5EAC8 75%, #D8E8C8 100%)'
           }}
         />
         
-        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-20">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Text Content */}
             <div className="z-10">
-              <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold text-[#1A2B1F] leading-tight mb-6">
-                Venda mais todos os dias com anúncios online que realmente{" "}
-                <span className="relative">
-                  funcionam!
-                  <span className="absolute -bottom-2 left-0 w-full h-1 bg-[#1A2B1F]"></span>
-                </span>
+              <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#1A2B1F] leading-[1.15] mb-6 italic">
+                Venda mais todos<br />
+                os dias com anúncios<br />
+                online que realmente<br />
+                funcionam
               </h1>
               
-              <p className="text-lg lg:text-xl text-[#1A2B1F]/80 mb-8 max-w-lg">
-                Transformamos seu investimento em campanhas pagas em resultados reais,{" "}
-                <span className="font-semibold">sem desperdício de dinheiro.</span>
+              <p className="text-base lg:text-lg text-[#1A2B1F] mb-8 max-w-sm italic">
+                Transforme seu investimento<br />
+                em anúncios em faturamento<br />
+                real, <span className="font-bold not-italic">sem desperdício de dinheiro.</span>
               </p>
               
               <button 
                 data-testid="button-hero-cta"
-                className="inline-flex items-center gap-3 bg-[#1A2B1F] text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-[#2A3B2F] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+                className="inline-flex items-center bg-[#D4F53A] text-[#1A2B1F] px-8 py-4 font-bold text-sm tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
               >
-                FALAR COM CONSULTOR
-                <ArrowRight className="w-5 h-5" />
+                ENTRAR EM CONTATO
               </button>
             </div>
             
-            {/* Hero Image Placeholder */}
+            {/* Hero Image - Diamond shape with multiple borders */}
             <div className="relative flex justify-center lg:justify-end">
-              <div 
-                className="w-[350px] h-[450px] lg:w-[400px] lg:h-[500px] bg-[#1A2B1F]/10 rounded-3xl flex items-center justify-center"
-                data-testid="img-hero-placeholder"
-              >
-                <span className="text-[#1A2B1F]/40 text-center px-8">
-                  [Foto do profissional apontando]
-                </span>
+              <div className="relative w-[280px] h-[280px] lg:w-[340px] lg:h-[340px]">
+                {/* Outer decorative borders */}
+                <div 
+                  className="absolute inset-0 border-2 border-[#B8D4A8] rotate-45 rounded-[40px] lg:rounded-[50px]"
+                  style={{ transform: 'rotate(45deg) scale(1.15)' }}
+                />
+                <div 
+                  className="absolute inset-0 border-2 border-[#C8E4B8]/60 rotate-45 rounded-[40px] lg:rounded-[50px]"
+                  style={{ transform: 'rotate(45deg) scale(1.08)' }}
+                />
+                
+                {/* Main diamond container */}
+                <div 
+                  className="absolute inset-0 bg-white/80 rotate-45 rounded-[35px] lg:rounded-[45px] overflow-hidden border-4 border-[#9CC88A]"
+                  style={{ transform: 'rotate(45deg)' }}
+                >
+                  {/* Photo placeholder - counter-rotate */}
+                  <div 
+                    className="absolute inset-0 flex items-center justify-center"
+                    style={{ transform: 'rotate(-45deg) scale(1.4)' }}
+                    data-testid="img-hero-daniel"
+                  >
+                    <span className="text-[#1A2B1F]/30 text-center text-sm">
+                      [Foto Daniel]
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
