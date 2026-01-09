@@ -154,9 +154,9 @@ export default function Home() {
             
             {/* Right Column - Laptop with Card overlay */}
             <div className="relative">
-              {/* Green card with bullet points */}
-              <div className="bg-[#D4F53A]/30 border border-[#4A7C4E]/30 rounded-xl p-6 lg:p-8 mb-4 lg:absolute lg:left-0 lg:top-0 lg:w-[280px] lg:z-10">
-                <ul className="space-y-4 text-[#1A2B1F] text-sm lg:text-base">
+              {/* Green card with bullet points - wider, shorter */}
+              <div className="bg-[#D4F53A]/30 border border-[#4A7C4E]/30 rounded-xl p-4 lg:p-6 mb-4 lg:absolute lg:left-0 lg:top-0 lg:w-[320px] lg:z-10">
+                <ul className="space-y-2 text-[#1A2B1F] text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
                     <span>Perde muito tempo tentando decifrar configurações complexas.</span>
