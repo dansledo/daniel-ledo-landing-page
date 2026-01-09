@@ -296,7 +296,7 @@ export default function Home() {
           />
         </svg>
         
-        {/* SVG divider - Mobile version with shorter bump */}
+        {/* SVG divider - Mobile version with proportional bump */}
         <svg 
           className="absolute inset-0 w-full h-full md:hidden" 
           viewBox="0 0 400 100" 
@@ -305,7 +305,7 @@ export default function Home() {
         >
           <rect x="0" y="0" width="400" height="50" fill="#0D1810"/>
           <path 
-            d="M0 100 L0 50 L50 50 Q65 50 70 42 Q80 25 90 25 Q100 25 110 42 Q115 50 130 50 L400 50 L400 100 Z" 
+            d="M0 100 L0 50 L40 50 Q55 50 60 35 Q70 5 90 5 Q110 5 120 35 Q125 50 140 50 L400 50 L400 100 Z" 
             fill="#E6EAEB"
           />
         </svg>
