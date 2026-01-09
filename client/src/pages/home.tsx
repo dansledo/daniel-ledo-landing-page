@@ -328,7 +328,7 @@ export default function Home() {
 
       {/* Testimonials Section */}
       <section className="pt-12 pb-20 px-6 lg:px-8 bg-[#E6EAEB]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-4xl mx-auto">
           <div className="text-left mb-12">
             <p className="text-lg lg:text-xl text-[#1A2B1F] mb-1 italic">
               Como eu sempre digo:
@@ -342,7 +342,7 @@ export default function Home() {
             </h2>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8">
             {/* Testimonial 1 */}
             <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#1A2B1F]/5">
               <div className="flex items-center gap-4 mb-6">
