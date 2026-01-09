@@ -69,11 +69,11 @@ export default function Home() {
       </section>
 
       {/* Problems Section - Green Background */}
-      <section className="py-10 lg:py-12 px-6 lg:px-8 bg-[#D4F53A]">
+      <section className="py-8 lg:py-10 px-6 lg:px-8 bg-[#D4F53A]">
         <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-[1fr_1.2fr] gap-6 lg:gap-10 items-center">
+          <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-start lg:items-center">
             {/* Left Column - Main Text */}
-            <div>
+            <div className="flex-shrink-0">
               <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#1A2B1F] leading-[1.15] mb-4">
                 <span className="italic">Já investiu muito</span><br />
                 <span className="italic">em campanhas</span><br />
@@ -81,18 +81,18 @@ export default function Home() {
                 <span className="text-[#4A7C4E] italic">resultados?</span>
               </h2>
               
-              <p className="text-sm lg:text-base text-[#1A2B1F] leading-relaxed max-w-[320px]">
+              <p className="text-sm lg:text-base text-[#1A2B1F] leading-relaxed max-w-[280px]">
                 Se você já investiu em campanhas online e não viu retorno, sabe como isso é frustrante. Muitos negócios{" "}
                 <span className="underline decoration-[#1A2B1F] underline-offset-2">enfrentam os mesmos desafios...</span>
               </p>
             </div>
             
             {/* Right Column - Card with bullet points */}
-            <div className="bg-[#D5E3E5] rounded-lg p-5 lg:p-6">
-              <ul className="space-y-3 text-[#1A2B1F] text-sm">
+            <div className="bg-[#D5E3E5] rounded-lg p-5 lg:p-6 lg:max-w-[400px]">
+              <ul className="space-y-2 text-[#1A2B1F] text-sm">
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
-                  <span>Chegada de pessoas curiosas<br /><span className="font-semibold">que nunca fecham.</span></span>
+                  <span>Chegada de pessoas curiosas <span className="font-semibold">que nunca fecham.</span></span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
@@ -100,11 +100,11 @@ export default function Home() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
-                  <span><span className="font-semibold">Pessoas que buscam por<br />soluções que você não oferece.</span></span>
+                  <span><span className="font-semibold">Pessoas que buscam por soluções que você não oferece.</span></span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
-                  <span><span className="font-semibold">Fornecedores que gastam a verba<br />do seu anúncio para te prospectar.</span></span>
+                  <span><span className="font-semibold">Fornecedores que gastam a verba do seu anúncio para te prospectar.</span></span>
                 </li>
               </ul>
             </div>
