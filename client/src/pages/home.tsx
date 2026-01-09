@@ -274,20 +274,38 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="py-20 px-6 lg:px-8 bg-[#F5F5F0]">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-4">
-            <p className="text-sm text-[#1A2B1F]/60 mb-2">Como eu sempre digo:</p>
-            <p className="text-lg font-semibold text-[#1A2B1F] italic">
+      {/* Curved Arrow Transition */}
+      <section className="relative bg-[#E8EBE5] pt-16 pb-8">
+        {/* Arrow icon at top center */}
+        <div className="absolute -top-8 left-1/2 transform -translate-x-1/2">
+          <div className="w-16 h-16 rounded-full bg-[#E8EBE5] flex items-center justify-center border-4 border-[#0D1810]">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A2B1F" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+          </div>
+        </div>
+        
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 pt-8">
+          {/* Left aligned text */}
+          <div className="max-w-2xl">
+            <p className="text-base text-[#1A2B1F]/70 italic mb-1">
+              Como eu sempre digo:
+            </p>
+            <p className="text-xl lg:text-2xl font-semibold text-[#1A2B1F] italic mb-6">
               "Quem anuncia não fica sem cliente"
             </p>
+            
+            <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-[#1A2B1F] leading-tight">
+              Veja a opinião de quem<br />
+              já provou isso na prática
+            </h2>
           </div>
-          
-          <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-[#1A2B1F] text-center mb-16">
-            Veja a opinião de quem<br />
-            já provou isso na prática
-          </h2>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-16 px-6 lg:px-8 bg-[#E8EBE5]">
+        <div className="max-w-7xl mx-auto">
           
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* Testimonial 1 */}
