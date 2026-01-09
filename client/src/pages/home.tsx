@@ -274,34 +274,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section Divider - Curved Transition with Arrow Button */}
-      <div className="relative h-[120px] overflow-visible">
-        {/* Top part - dark background continuation */}
-        <div className="absolute inset-x-0 top-0 h-[60px] bg-[#0D1810]"></div>
+      {/* Section Divider - Straight line with small bubble around circle */}
+      <div className="relative h-[100px] overflow-visible">
+        {/* Top part - dark background */}
+        <div className="absolute inset-x-0 top-0 h-[50px] bg-[#0D1810]"></div>
         
         {/* Bottom part - light background */}
-        <div className="absolute inset-x-0 bottom-0 h-[60px] bg-[#E6EAEB]"></div>
+        <div className="absolute inset-x-0 bottom-0 h-[50px] bg-[#E6EAEB]"></div>
         
-        {/* Curved SVG divider */}
+        {/* SVG divider - straight with small bump in center */}
         <svg 
           className="absolute inset-0 w-full h-full" 
-          viewBox="0 0 1440 120" 
+          viewBox="0 0 1440 100" 
           preserveAspectRatio="none"
           fill="none"
         >
-          {/* Dark background top */}
-          <rect x="0" y="0" width="1440" height="60" fill="#0D1810"/>
+          {/* Dark background top half */}
+          <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
           
-          {/* Light background with convex curve going up */}
+          {/* Light background with small central bump */}
           <path 
-            d="M0 120 L0 60 Q720 0 1440 60 L1440 120 Z" 
+            d="M0 100 L0 50 L660 50 C660 50 670 10 720 10 C770 10 780 50 780 50 L1440 50 L1440 100 Z" 
             fill="#E6EAEB"
           />
         </svg>
         
-        {/* Circular button with arrow - centered on the curve */}
-        <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-          <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-transparent flex items-center justify-center">
+        {/* Circular button with arrow - centered in the bump */}
+        <div className="absolute left-1/2 top-[25px] -translate-x-1/2 z-10">
+          <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path 
                 d="M10 4L10 16M10 16L5 11M10 16L15 11" 
