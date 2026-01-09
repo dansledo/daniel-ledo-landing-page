@@ -380,14 +380,12 @@ export default function Home() {
                   <span className="text-[#1A2B1F]/40 text-xs">Foto</span>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#1A2B1F]">Daniel Perini - Agência ZH6</h4>
+                  <h4 className="font-bold text-[#1A2B1F]">Daniel Penisi - Agência ZH8</h4>
                 </div>
               </div>
               
-              <Quote className="w-8 h-8 text-[#D4F53A] mb-4" />
-              
-              <p className="text-[#1A2B1F]/70 leading-relaxed">
-                Trabalhar com a gestão de tráfego do Daniel foi um divisor de águas para minha empresa. As campanhas são sempre otimizadas, os relatórios são claros, e o retorno sobre investimento superou todas as expectativas.
+              <p className="text-[#1A2B1F]/80 leading-relaxed text-sm">
+                A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
               </p>
               
               <div className="mt-6 flex gap-1">
@@ -411,10 +409,8 @@ export default function Home() {
                 </div>
               </div>
               
-              <Quote className="w-8 h-8 text-[#D4F53A] mb-4" />
-              
-              <p className="text-[#1A2B1F]/70 leading-relaxed">
-                Antes de conhecer o trabalho do Daniel, eu tentava fazer tudo sozinho e gastava muito sem resultado. Agora tenho campanhas profissionais, do conceito ao resultado, e minha agenda está sempre cheia.
+              <p className="text-[#1A2B1F]/80 leading-relaxed text-sm">
+                Jorge assina identidades visuais para eventos presenciais, do conceito ao key visual, sinalização e materiais, tudo alinhado para sua marca se destacar no dia e permanecer na memória.
               </p>
               
               <div className="mt-6 flex gap-1">
