@@ -274,7 +274,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section Divider - Straight line with small bubble around circle */}
+      {/* Section Divider - Straight line with small bubble on left */}
       <div className="relative h-[100px] overflow-visible">
         {/* Top part - dark background */}
         <div className="absolute inset-x-0 top-0 h-[50px] bg-[#0D1810]"></div>
@@ -282,7 +282,7 @@ export default function Home() {
         {/* Bottom part - light background */}
         <div className="absolute inset-x-0 bottom-0 h-[50px] bg-[#E6EAEB]"></div>
         
-        {/* SVG divider - straight with small bump in center */}
+        {/* SVG divider - straight with small bump on left side */}
         <svg 
           className="absolute inset-0 w-full h-full" 
           viewBox="0 0 1440 100" 
@@ -292,15 +292,15 @@ export default function Home() {
           {/* Dark background top half */}
           <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
           
-          {/* Light background with smooth rounded bump */}
+          {/* Light background with smooth rounded bump on left - aligned with max-w-4xl grid */}
           <path 
-            d="M0 100 L0 50 L620 50 Q650 50 660 35 Q680 5 720 5 Q760 5 780 35 Q790 50 820 50 L1440 50 L1440 100 Z" 
+            d="M0 100 L0 50 L230 50 Q260 50 270 35 Q290 5 330 5 Q370 5 390 35 Q400 50 430 50 L1440 50 L1440 100 Z" 
             fill="#E6EAEB"
           />
         </svg>
         
-        {/* Circular button with arrow - centered in the bump */}
-        <div className="absolute left-1/2 top-[25px] -translate-x-1/2 z-10">
+        {/* Circular button with arrow - positioned on left aligned with testimonial card */}
+        <div className="absolute left-0 top-[25px] z-10 max-w-4xl mx-auto w-full" style={{ left: '50%', transform: 'translateX(-50%)' }}>
           <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path 
