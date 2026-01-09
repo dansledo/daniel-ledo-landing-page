@@ -54,32 +54,31 @@ export default function Home() {
             
             {/* Hero Image - Diamond shape with multiple borders */}
             <div className="relative flex justify-center lg:justify-end">
-              <div className="relative w-[280px] h-[280px] lg:w-[340px] lg:h-[340px]">
-                {/* Outer decorative borders */}
+              <div className="relative w-[320px] h-[320px] lg:w-[380px] lg:h-[380px]">
+                {/* Outer decorative borders - rotated 45deg */}
                 <div 
-                  className="absolute inset-0 border-2 border-[#B8D4A8] rotate-45 rounded-[40px] lg:rounded-[50px]"
-                  style={{ transform: 'rotate(45deg) scale(1.15)' }}
+                  className="absolute inset-0 border-2 border-[#B8D4A8] rounded-[40px] lg:rounded-[50px]"
+                  style={{ transform: 'rotate(45deg) scale(1.12)' }}
                 />
                 <div 
-                  className="absolute inset-0 border-2 border-[#C8E4B8]/60 rotate-45 rounded-[40px] lg:rounded-[50px]"
-                  style={{ transform: 'rotate(45deg) scale(1.08)' }}
+                  className="absolute inset-0 border-2 border-[#C8E4B8]/60 rounded-[40px] lg:rounded-[50px]"
+                  style={{ transform: 'rotate(45deg) scale(1.06)' }}
                 />
                 
-                {/* Main diamond container */}
+                {/* Main diamond container - rotated 45deg */}
                 <div 
-                  className="absolute inset-0 bg-white/80 rotate-45 rounded-[35px] lg:rounded-[45px] overflow-hidden border-4 border-[#9CC88A]"
+                  className="absolute inset-0 rounded-[35px] lg:rounded-[45px] overflow-hidden border-4 border-[#9CC88A]"
                   style={{ transform: 'rotate(45deg)' }}
+                />
+                
+                {/* Photo - stays upright, not rotated */}
+                <div 
+                  className="absolute inset-0 flex items-end justify-center"
+                  data-testid="img-hero-daniel"
                 >
-                  {/* Photo placeholder - counter-rotate */}
-                  <div 
-                    className="absolute inset-0 flex items-center justify-center"
-                    style={{ transform: 'rotate(-45deg) scale(1.4)' }}
-                    data-testid="img-hero-daniel"
-                  >
-                    <span className="text-[#1A2B1F]/30 text-center text-sm">
-                      [Foto Daniel]
-                    </span>
-                  </div>
+                  <span className="text-[#1A2B1F]/30 text-center text-sm mb-8">
+                    [Foto Daniel]
+                  </span>
                 </div>
               </div>
             </div>
