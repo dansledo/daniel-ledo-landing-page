@@ -292,15 +292,15 @@ export default function Home() {
           {/* Dark background top half */}
           <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
           
-          {/* Light background with smooth rounded bump */}
+          {/* Light background with smooth rounded bump - positioned left */}
           <path 
-            d="M0 100 L0 50 L620 50 Q650 50 660 35 Q680 5 720 5 Q760 5 780 35 Q790 50 820 50 L1440 50 L1440 100 Z" 
+            d="M0 100 L0 50 L200 50 Q230 50 240 35 Q260 5 300 5 Q340 5 360 35 Q370 50 400 50 L1440 50 L1440 100 Z" 
             fill="#E6EAEB"
           />
         </svg>
         
-        {/* Circular button with arrow - centered in the bump */}
-        <div className="absolute left-1/2 top-[25px] -translate-x-1/2 z-10">
+        {/* Circular button with arrow - aligned left */}
+        <div className="absolute left-[20.8%] top-[25px] -translate-x-1/2 z-10">
           <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path 
