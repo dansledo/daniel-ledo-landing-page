@@ -274,50 +274,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section Divider with Curved Transition */}
-      <div className="relative">
-        {/* Dark top part */}
-        <div className="h-16 bg-[#0D1810]"></div>
-        
-        {/* SVG Curved Divider */}
-        <div className="relative">
-          <svg 
-            viewBox="0 0 1440 120" 
-            className="w-full h-auto block"
-            preserveAspectRatio="none"
-            style={{ marginTop: '-1px', marginBottom: '-1px' }}
-          >
-            {/* Dark background rect */}
-            <rect x="0" y="0" width="1440" height="60" fill="#0D1810"/>
-            {/* Light background rect */}
-            <rect x="0" y="60" width="1440" height="60" fill="#E8EBE9"/>
-            {/* Curved path that creates the bell curve effect */}
-            <path 
-              d="M0,60 L580,60 Q720,120 860,60 L1440,60 L1440,0 L0,0 Z" 
-              fill="#0D1810"
-            />
-          </svg>
-          
-          {/* Circle button with arrow */}
-          <div className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
-            <div 
-              className="w-16 h-16 rounded-full border-2 border-[#1A2B1F] bg-[#E8EBE9] flex items-center justify-center cursor-pointer hover:bg-[#D4F53A] transition-colors duration-300"
-              data-testid="button-scroll-down"
-            >
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A2B1F" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M12 5v14"/>
-                <path d="M19 12l-7 7-7-7"/>
-              </svg>
-            </div>
-          </div>
-        </div>
-        
-        {/* Light bottom part */}
-        <div className="h-8 bg-[#E8EBE9]"></div>
-      </div>
-
       {/* Testimonials Section */}
-      <section className="py-16 px-6 lg:px-8 bg-[#E8EBE9]">
+      <section className="py-20 px-6 lg:px-8 bg-[#F5F5F0]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-4">
             <p className="text-sm text-[#1A2B1F]/60 mb-2">Como eu sempre digo:</p>
