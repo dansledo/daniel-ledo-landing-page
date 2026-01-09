@@ -282,25 +282,36 @@ export default function Home() {
         {/* Bottom part - light background */}
         <div className="absolute inset-x-0 bottom-0 h-[50px] bg-[#E6EAEB]"></div>
         
-        {/* SVG divider - straight with small bump in center */}
+        {/* SVG divider - Desktop version */}
         <svg 
-          className="absolute inset-0 w-full h-full" 
+          className="absolute inset-0 w-full h-full hidden md:block" 
           viewBox="0 0 1440 100" 
           preserveAspectRatio="none"
           fill="none"
         >
-          {/* Dark background top half */}
           <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
-          
-          {/* Light background with smooth rounded bump - positioned left */}
           <path 
             d="M0 100 L0 50 L200 50 Q230 50 240 35 Q260 5 300 5 Q340 5 360 35 Q370 50 400 50 L1440 50 L1440 100 Z" 
             fill="#E6EAEB"
           />
         </svg>
         
+        {/* SVG divider - Mobile version with proportional bump */}
+        <svg 
+          className="absolute inset-0 w-full h-full md:hidden" 
+          viewBox="0 0 400 100" 
+          preserveAspectRatio="none"
+          fill="none"
+        >
+          <rect x="0" y="0" width="400" height="50" fill="#0D1810"/>
+          <path 
+            d="M0 100 L0 50 L40 50 Q55 50 60 35 Q70 5 90 5 Q110 5 120 35 Q125 50 140 50 L400 50 L400 100 Z" 
+            fill="#E6EAEB"
+          />
+        </svg>
+        
         {/* Circular button with arrow - aligned left */}
-        <div className="absolute left-[20.8%] top-[25px] -translate-x-1/2 z-10">
+        <div className="absolute left-[22.5%] md:left-[20.8%] top-[25px] -translate-x-1/2 z-10">
           <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path 
