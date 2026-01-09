@@ -152,11 +152,11 @@ export default function Home() {
               </p>
             </div>
             
-            {/* Right Column - Laptop with Card overlay */}
-            <div className="relative">
-              {/* Green card with bullet points */}
-              <div className="bg-[#D4F53A]/30 border border-[#4A7C4E]/30 rounded-xl p-6 lg:p-8 mb-4 lg:absolute lg:left-0 lg:top-0 lg:w-[280px] lg:z-10">
-                <ul className="space-y-4 text-[#1A2B1F] text-sm lg:text-base">
+            {/* Right Column - Card overlay on top of Laptop */}
+            <div className="relative flex flex-col lg:flex-row items-start gap-4">
+              {/* Green card with bullet points - 2 columns */}
+              <div className="bg-[#D4F53A]/30 border border-[#4A7C4E]/30 rounded-xl p-5 lg:p-6 lg:absolute lg:left-0 lg:top-4 lg:w-[320px] lg:z-10">
+                <ul className="grid grid-cols-2 gap-x-4 gap-y-3 text-[#1A2B1F] text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
                     <span>Perde muito tempo tentando decifrar configurações complexas.</span>
@@ -178,7 +178,7 @@ export default function Home() {
               
               {/* Laptop placeholder */}
               <div 
-                className="lg:ml-auto lg:w-[400px] h-[280px] lg:h-[320px] bg-[#4A7C4E] rounded-lg flex items-center justify-center lg:mt-8"
+                className="lg:ml-auto lg:w-[380px] h-[220px] lg:h-[260px] bg-[#4A7C4E] rounded-lg flex items-center justify-center w-full lg:mt-6"
                 data-testid="img-laptop-placeholder"
               >
                 <span className="text-white/60 text-center px-8">
