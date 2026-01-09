@@ -27,7 +27,7 @@ export default function Home() {
           }}
         />
         
-        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-20">
+        <div className="relative max-w-6xl mx-auto px-6 lg:px-16 xl:px-20 py-16 lg:py-20">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Text Content */}
             <div className="z-10">
@@ -87,7 +87,7 @@ export default function Home() {
       </section>
 
       {/* Problems Section - Green Background */}
-      <section className="py-8 lg:py-10 px-6 lg:px-8 bg-[#D4F53A]">
+      <section className="py-8 lg:py-10 px-6 lg:px-16 xl:px-20 bg-[#D4F53A]">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-start lg:items-center justify-center">
             {/* Left Column - Main Text */}
@@ -131,7 +131,7 @@ export default function Home() {
       </section>
 
       {/* Managing Campaigns Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-8 bg-[#E6EAEB]">
+      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Left Column - Text */}
@@ -193,7 +193,7 @@ export default function Home() {
       </section>
 
       {/* Why Not Invest Section - Dark Background with Neon Icons */}
-      <section className="py-20 px-6 lg:px-8 bg-[#0D1810] relative overflow-hidden">
+      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#0D1810] relative overflow-hidden">
         {/* Subtle grid pattern overlay */}
         <div 
           className="absolute inset-0 opacity-20"
@@ -203,7 +203,7 @@ export default function Home() {
           }}
         />
         
-        <div className="max-w-7xl mx-auto relative z-10">
+        <div className="max-w-6xl mx-auto relative z-10">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             {/* Left Column - Text */}
             <div>
@@ -354,8 +354,8 @@ export default function Home() {
       </div>
 
       {/* Testimonials Section */}
-      <section className="pt-12 pb-20 px-6 lg:px-8 bg-[#E6EAEB]">
-        <div className="max-w-4xl mx-auto">
+      <section className="pt-12 pb-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
+        <div className="max-w-6xl mx-auto">
           <div className="text-left mb-12">
             <p className="text-lg lg:text-xl text-[#1A2B1F] mb-1 italic">
               Como eu sempre digo:
@@ -428,7 +428,7 @@ export default function Home() {
       </section>
 
       {/* About Daniel Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-8 bg-[#E6EAEB]">
+      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
         <div className="max-w-6xl mx-auto">
           {/* Title */}
           <div className="mb-8 lg:mb-12">
@@ -483,7 +483,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-8 bg-[#E6EAEB]">
+      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
         <div className="max-w-6xl mx-auto">
           {/* Top row - Title and description */}
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 mb-8">
@@ -523,7 +523,7 @@ export default function Home() {
       </section>
 
       {/* Form Section - Dark Green */}
-      <section className="py-20 px-6 lg:px-8 bg-[#1A2B1F]">
+      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#1A2B1F]">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white mb-4">
             Preencha o formulário e ganhe uma{" "}
