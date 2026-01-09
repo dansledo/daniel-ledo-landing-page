@@ -68,61 +68,45 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Problems Section */}
-      <section className="py-20 px-6 lg:px-8 bg-[#F5F5F0]">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
+      {/* Problems Section - Green Background */}
+      <section className="py-12 lg:py-16 px-6 lg:px-8 bg-[#D4F53A]">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Left Column - Main Text */}
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-[#1A2B1F] leading-tight mb-6">
-                Já investiu muito em campanhas que{" "}
-                <span className="text-[#D4F53A] bg-[#1A2B1F] px-3 py-1 inline-block">
-                  não deram resultados?
-                </span>
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#1A2B1F] leading-tight mb-6">
+                Já investiu muito<br />
+                em campanhas<br />
+                <span className="text-[#4A7C4E]">que não deram</span><br />
+                <span className="text-[#4A7C4E]">resultados?</span>
               </h2>
               
-              <p className="text-lg text-[#1A2B1F]/70 mb-8">
-                Se você já investiu em campanhas que não funcionaram, entenda que o problema provavelmente não é você, nem o seu negócio, e sim a estratégia por trás dos anúncios, métricas erradas.
+              <p className="text-base lg:text-lg text-[#1A2B1F] leading-relaxed">
+                Se você já investiu em campanhas online e não viu retorno, sabe como isso é frustrante. Muitos negócios{" "}
+                <span className="underline decoration-[#1A2B1F] underline-offset-2">enfrentam os mesmos desafios...</span>
               </p>
             </div>
             
-            {/* Right Column - Checklist */}
-            <div className="space-y-5">
-              <div className="flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-[#D4F53A] flex items-center justify-center flex-shrink-0 mt-1">
-                  <Check className="w-5 h-5 text-[#1A2B1F]" />
-                </div>
-                <p className="text-lg text-[#1A2B1F]">
-                  <span className="font-semibold">Dificuldades de segmentar</span> corretamente
-                </p>
-              </div>
-              
-              <div className="flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-[#D4F53A] flex items-center justify-center flex-shrink-0 mt-1">
-                  <Check className="w-5 h-5 text-[#1A2B1F]" />
-                </div>
-                <p className="text-lg text-[#1A2B1F]">
-                  <span className="font-semibold">Leads de registro que você não atende</span>
-                </p>
-              </div>
-              
-              <div className="flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-[#D4F53A] flex items-center justify-center flex-shrink-0 mt-1">
-                  <Check className="w-5 h-5 text-[#1A2B1F]" />
-                </div>
-                <p className="text-lg text-[#1A2B1F]">
-                  <span className="font-semibold">Pouco para baixíssimo retorno</span>
-                </p>
-              </div>
-              
-              <div className="flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-[#D4F53A] flex items-center justify-center flex-shrink-0 mt-1">
-                  <Check className="w-5 h-5 text-[#1A2B1F]" />
-                </div>
-                <p className="text-lg text-[#1A2B1F]">
-                  <span className="font-semibold">Anunciantes que gastam e vendem</span>
-                </p>
-              </div>
+            {/* Right Column - Card with bullet points */}
+            <div className="bg-[#E6EAEB]/80 rounded-xl p-6 lg:p-8">
+              <ul className="space-y-4 text-[#1A2B1F] text-sm lg:text-base">
+                <li className="flex items-start gap-2">
+                  <span className="font-bold mt-0.5">•</span>
+                  <span>Chegada de pessoas curiosas <span className="font-semibold">que nunca fecham.</span></span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-bold mt-0.5">•</span>
+                  <span><span className="font-semibold">Leads de regiões que você não atende.</span></span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-bold mt-0.5">•</span>
+                  <span><span className="font-semibold">Pessoas que buscam por soluções que você não oferece.</span></span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-bold mt-0.5">•</span>
+                  <span><span className="font-semibold">Fornecedores que gastam a verba do seu anúncio para te prospectar.</span></span>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
