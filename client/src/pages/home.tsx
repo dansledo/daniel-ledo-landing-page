@@ -275,35 +275,35 @@ export default function Home() {
       </section>
 
       {/* Section Divider - Straight line with small bubble on left */}
-      <div className="relative h-[100px] overflow-visible">
+      <div className="relative h-[120px] overflow-visible">
         {/* Top part - dark background */}
-        <div className="absolute inset-x-0 top-0 h-[50px] bg-[#0D1810]"></div>
+        <div className="absolute inset-x-0 top-0 h-[60px] bg-[#0D1810]"></div>
         
         {/* Bottom part - light background */}
-        <div className="absolute inset-x-0 bottom-0 h-[50px] bg-[#E6EAEB]"></div>
+        <div className="absolute inset-x-0 bottom-0 h-[60px] bg-[#E6EAEB]"></div>
         
         {/* Container for both SVG and button aligned together */}
         <div className="absolute inset-x-0 top-0 h-full max-w-4xl mx-auto px-6 lg:px-8">
-          {/* SVG bubble behind the button */}
+          {/* SVG bubble behind the button - original size */}
           <svg 
             className="absolute top-0 left-0 h-full" 
-            width="150"
-            height="100"
-            viewBox="0 0 150 100" 
+            width="200"
+            height="120"
+            viewBox="0 0 200 120" 
             fill="none"
-            style={{ marginLeft: '-20px' }}
+            style={{ marginLeft: '-30px' }}
           >
             {/* Dark background */}
-            <rect x="0" y="0" width="150" height="50" fill="#0D1810"/>
-            {/* Light bump */}
+            <rect x="0" y="0" width="200" height="60" fill="#0D1810"/>
+            {/* Light bump - original larger size */}
             <path 
-              d="M0 100 L0 50 L20 50 Q40 50 50 35 Q65 5 75 5 Q85 5 100 35 Q110 50 130 50 L150 50 L150 100 Z" 
+              d="M0 120 L0 60 L30 60 Q60 60 70 40 Q90 5 100 5 Q110 5 130 40 Q140 60 170 60 L200 60 L200 120 Z" 
               fill="#E6EAEB"
             />
           </svg>
           
           {/* Circular button with arrow */}
-          <div className="absolute top-[22px] left-[28px] z-10">
+          <div className="absolute top-[32px] left-[42px] z-10">
             <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                 <path 
@@ -321,12 +321,12 @@ export default function Home() {
         {/* Full width backgrounds for areas outside the bubble */}
         <svg 
           className="absolute inset-0 w-full h-full -z-10" 
-          viewBox="0 0 1440 100" 
+          viewBox="0 0 1440 120" 
           preserveAspectRatio="none"
           fill="none"
         >
-          <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
-          <rect x="0" y="50" width="1440" height="50" fill="#E6EAEB"/>
+          <rect x="0" y="0" width="1440" height="60" fill="#0D1810"/>
+          <rect x="0" y="60" width="1440" height="60" fill="#E6EAEB"/>
         </svg>
       </div>
 
