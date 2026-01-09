@@ -129,35 +129,60 @@ export default function Home() {
       </section>
 
       {/* Managing Campaigns Section */}
-      <section className="py-20 px-6 lg:px-8 bg-[#F5F5F0]">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            {/* Left Column */}
+      <section className="py-16 lg:py-20 px-6 lg:px-8 bg-[#E6EAEB]">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+            {/* Left Column - Text */}
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-[#1A2B1F] leading-tight mb-6">
-                Gerenciar as campanhas sozinho tem sido{" "}
-                <span className="text-[#D4F53A] bg-[#1A2B1F] px-3 py-1 inline-block">
-                  confuso
-                </span>{" "}
-                e{" "}
-                <span className="text-[#D4F53A] bg-[#1A2B1F] px-3 py-1 inline-block">
-                  desgastante?
-                </span>
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#1A2B1F] leading-tight mb-6">
+                Gerenciar as<br />
+                campanhas sozinho<br />
+                <span className="text-[#4A7C4E]">têm sido confuso</span><br />
+                <span className="text-[#4A7C4E]">e desgastante?</span>
               </h2>
               
-              <p className="text-lg text-[#1A2B1F]/70 mb-8">
-                Muitos negócios já desistiram porque acharam muito complexo usar todas as técnicas de tráfego. A situação de fazer tudo sozinho pode ser desgastante. Você quer gerenciar seu negócio ou ficar o dia inteiro tentando aprender a configurar campanhas?
+              <p className="text-base lg:text-lg text-[#1A2B1F] leading-relaxed mb-4">
+                Muitos negócios já descobriram que apenas{" "}
+                <span className="underline decoration-[#1A2B1F] underline-offset-2">investir em anúncios não é suficiente.</span>
+              </p>
+              
+              <p className="text-base lg:text-lg text-[#1A2B1F] leading-relaxed">
+                Sem experiência e estratégia, tentar gerenciar suas próprias campanhas pode acabar custando tempo, dinheiro e{" "}
+                <span className="underline decoration-[#1A2B1F] underline-offset-2">oportunidades de vendas.</span>
               </p>
             </div>
             
-            {/* Right Column - Laptop Image */}
-            <div className="flex justify-center">
+            {/* Right Column - Laptop with Card overlay */}
+            <div className="relative">
+              {/* Green card with bullet points */}
+              <div className="bg-[#D4F53A]/30 border border-[#4A7C4E]/30 rounded-xl p-6 lg:p-8 mb-4 lg:absolute lg:left-0 lg:top-0 lg:w-[280px] lg:z-10">
+                <ul className="space-y-4 text-[#1A2B1F] text-sm lg:text-base">
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Perde muito tempo tentando decifrar configurações complexas.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Fica confuso ao analisar as métricas das plataformas.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Não sabe muito bem como otimizar as campanhas.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Acaba perdendo performance ao fazer alterações nas campanhas.</span>
+                  </li>
+                </ul>
+              </div>
+              
+              {/* Laptop placeholder */}
               <div 
-                className="w-full max-w-[500px] h-[350px] bg-[#1A2B1F]/10 rounded-2xl flex items-center justify-center"
+                className="lg:ml-auto lg:w-[400px] h-[280px] lg:h-[320px] bg-[#4A7C4E] rounded-lg flex items-center justify-center lg:mt-8"
                 data-testid="img-laptop-placeholder"
               >
-                <span className="text-[#1A2B1F]/40 text-center px-8">
-                  [Imagem do laptop com dashboard]
+                <span className="text-white/60 text-center px-8">
+                  [Imagem do laptop]
                 </span>
               </div>
             </div>
