@@ -28,9 +28,9 @@ export default function Home() {
         />
         
         <div className="relative max-w-6xl mx-auto px-6 lg:px-16 xl:px-20 py-12 lg:py-16 xl:py-20">
-          <div className="grid lg:grid-cols-2 gap-6 lg:gap-8 items-center">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
             {/* Text Content */}
-            <div className="z-10">
+            <div className="z-10 text-left">
               <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.12] mb-5 lg:mb-6 italic">
                 Venda mais todos<br />
                 os dias com anúncios<br />
@@ -53,11 +53,11 @@ export default function Home() {
             </div>
             
             {/* Hero Image - Diamond with photo */}
-            <div className="relative flex justify-center lg:justify-end">
+            <div className="relative flex justify-center lg:justify-end items-center">
               <img 
                 src="/daniel_hero.png" 
                 alt="Daniel Ledo" 
-                className="w-[280px] h-[280px] lg:w-[360px] lg:h-[360px] xl:w-[400px] xl:h-[400px] object-contain"
+                className="w-[300px] h-[300px] lg:w-[420px] lg:h-[420px] xl:w-[480px] xl:h-[480px] object-contain"
                 data-testid="img-hero-daniel"
               />
             </div>
