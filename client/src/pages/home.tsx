@@ -492,78 +492,65 @@ export default function Home() {
         </div>
       </div>
       {/* Form Section - Dark Green */}
-      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#051412]">
-        <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white mb-4">
-            Preencha o formulário e ganhe uma{" "}
-            <span className="text-[#D4F53A]">consultoria gratuita</span>
+      <section className="py-16 lg:py-24 px-6 lg:px-16 xl:px-20 bg-[#051412]">
+        <div className="max-w-2xl mx-auto text-center">
+          <h2 className="text-2xl lg:text-3xl xl:text-4xl font-extrabold text-[#D4F53A] leading-tight mb-4">
+            Preencha o formulário e ganhe<br />
+            uma consultoria gratuita
           </h2>
           
-          <p className="text-white/70 mb-12">
-            Deixe seus dados abaixo que nossa equipe vai entrar em contato para entender o seu negócio, apresentar uma proposta personalizada para os seus resultados. Não vamos enviar spam. Prometemos!
+          <p className="text-white/70 text-sm lg:text-base mb-10 max-w-xl mx-auto">
+            Vou analisar seu site e campanhas por dentro, sem cobrar nada, e mostrar exatamente o que pode ser ajustado para melhorar seus resultados. Não deixe essa chance passar!
           </p>
           
-          <form onSubmit={handleSubmit} className="space-y-6">
-            <div>
-              <label className="block text-left text-white/80 mb-2 text-sm font-medium">
-                Qual o seu nome?
-              </label>
-              <input
-                type="text"
-                data-testid="input-name"
-                placeholder="Digite seu nome completo"
-                value={formData.name}
-                onChange={(e) => setFormData({...formData, name: e.target.value})}
-                className="w-full px-6 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-[#D4F53A] transition-colors"
-              />
-            </div>
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <input
+              type="text"
+              data-testid="input-name"
+              placeholder="Nome"
+              value={formData.name}
+              onChange={(e) => setFormData({...formData, name: e.target.value})}
+              className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
+            />
             
-            <div>
-              <label className="block text-left text-white/80 mb-2 text-sm font-medium">
-                E o seu e-mail?
-              </label>
-              <input
-                type="email"
-                data-testid="input-email"
-                placeholder="exemplo@email.com"
-                value={formData.email}
-                onChange={(e) => setFormData({...formData, email: e.target.value})}
-                className="w-full px-6 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-[#D4F53A] transition-colors"
-              />
-            </div>
+            <input
+              type="email"
+              data-testid="input-email"
+              placeholder="Email"
+              value={formData.email}
+              onChange={(e) => setFormData({...formData, email: e.target.value})}
+              className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
+            />
             
-            <div>
-              <label className="block text-left text-white/80 mb-2 text-sm font-medium">
-                E o seu WhatsApp?
-              </label>
-              <input
-                type="tel"
-                data-testid="input-phone"
-                placeholder="(00) 00000-0000"
-                value={formData.phone}
-                onChange={(e) => setFormData({...formData, phone: e.target.value})}
-                className="w-full px-6 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-[#D4F53A] transition-colors"
-              />
-            </div>
+            <input
+              type="tel"
+              data-testid="input-phone"
+              placeholder="Telefone"
+              value={formData.phone}
+              onChange={(e) => setFormData({...formData, phone: e.target.value})}
+              className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
+            />
             
-            <div>
-              <label className="block text-left text-white/80 mb-2 text-sm font-medium">
-                Qual o seu nicho?
-              </label>
-              <input
-                type="text"
-                data-testid="input-business"
-                placeholder="Ex: E-commerce, Serviços, Educação..."
-                value={formData.business}
-                onChange={(e) => setFormData({...formData, business: e.target.value})}
-                className="w-full px-6 py-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-[#D4F53A] transition-colors"
-              />
-            </div>
+            <input
+              type="text"
+              data-testid="input-business"
+              placeholder="Qual é sua área de atuação?"
+              value={formData.business}
+              onChange={(e) => setFormData({...formData, business: e.target.value})}
+              className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
+            />
+            
+            <input
+              type="text"
+              data-testid="input-traffic"
+              placeholder="Já investe em tráfego pago?"
+              className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
+            />
             
             <button
               type="submit"
               data-testid="button-submit-form"
-              className="w-full bg-[#D4F53A] text-[#051412] py-5 rounded-xl font-bold text-lg hover:bg-[#C4E52A] transition-all duration-300 mt-8"
+              className="w-full bg-[#D4F53A] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300 mt-4"
             >
               QUERO MINHA CONSULTORIA GRATUITA
             </button>
@@ -571,21 +558,11 @@ export default function Home() {
         </div>
       </section>
       {/* Footer */}
-      <footer className="py-8 px-6 lg:px-8 bg-[#151F18]">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <footer className="py-6 px-6 bg-[#051412] border-t border-[#D4F53A]/20">
+        <div className="max-w-7xl mx-auto text-center">
           <p className="text-white/60 text-sm">
-            Todos os direitos reservados • Instagram: @danielledo
+            Todos os direitos reservados - Instagram @dansledo
           </p>
-          
-          <div className="flex items-center gap-4">
-            <a 
-              href="#" 
-              data-testid="link-instagram"
-              className="text-white/60 hover:text-[#D4F53A] transition-colors"
-            >
-              <Instagram className="w-5 h-5" />
-            </a>
-          </div>
         </div>
       </footer>
     </div>
