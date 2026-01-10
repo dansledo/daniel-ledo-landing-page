@@ -319,68 +319,56 @@ export default function Home() {
       {/* Testimonials Section */}
       <section className="pt-10 lg:pt-14 pb-16 lg:pb-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
-          <div className="text-left mb-10 lg:mb-14">
-            <p className="text-base lg:text-lg text-[#051412] mb-1 italic">
+          <div className="text-left mb-10 lg:mb-12">
+            <p className="text-base lg:text-lg text-[#051412] mb-0 italic">
               Como eu sempre digo:
             </p>
-            <p className="text-lg lg:text-xl text-[#051412] italic underline decoration-[#051412] underline-offset-4 mb-5 lg:mb-6">
+            <p className="text-lg lg:text-xl text-[#051412] italic underline decoration-[#051412] underline-offset-4 mb-4">
               "Quem anuncia não fica sem cliente"
             </p>
-            <h2 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.1]">
+            <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-[1.1]">
               Veja a opinião de quem<br />
               já provou isso na prática
             </h2>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
             {/* Testimonial 1 */}
-            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5">
-              <div className="flex items-center gap-4 mb-5">
-                <div 
-                  className="w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center flex-shrink-0"
-                  data-testid="img-testimonial-1"
-                >
-                  <span className="text-[#051412]/40 text-xs">Foto</span>
-                </div>
-                <div>
-                  <h4 className="font-bold text-[#051412] text-sm lg:text-base">Daniel Penisi - Agência ZH8</h4>
-                </div>
+            <div>
+              {/* Video Placeholder - 9:16 aspect ratio */}
+              <div 
+                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
+                data-testid="video-testimonial-1"
+              >
+                {/* Vimeo video will be embedded here */}
               </div>
               
-              <p className="text-[#051412]/80 leading-relaxed text-sm lg:text-base">
+              <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
+                Daniel Penisi - Agência ZH8
+              </h4>
+              
+              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
                 A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
               </p>
-              
-              <div className="mt-5 flex gap-1">
-                {[1,2,3,4,5].map((star) => (
-                  <span key={star} className="text-[#D4F53A] text-lg lg:text-xl">★</span>
-                ))}
-              </div>
             </div>
             
             {/* Testimonial 2 */}
-            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5">
-              <div className="flex items-center gap-4 mb-5">
-                <div 
-                  className="w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center flex-shrink-0"
-                  data-testid="img-testimonial-2"
-                >
-                  <span className="text-[#051412]/40 text-xs">Foto</span>
-                </div>
-                <div>
-                  <h4 className="font-bold text-[#051412] text-sm lg:text-base">Jorge Santos - Jorge Design</h4>
-                </div>
+            <div>
+              {/* Video Placeholder - 9:16 aspect ratio */}
+              <div 
+                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
+                data-testid="video-testimonial-2"
+              >
+                {/* Vimeo video will be embedded here */}
               </div>
               
-              <p className="text-[#051412]/80 leading-relaxed text-sm lg:text-base">
+              <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
+                Jorge Santos - Jorge Design
+              </h4>
+              
+              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
                 Jorge assina identidades visuais para eventos presenciais, do conceito ao key visual, sinalização e materiais, tudo alinhado para sua marca se destacar no dia e permanecer na memória.
               </p>
-              
-              <div className="mt-5 flex gap-1">
-                {[1,2,3,4,5].map((star) => (
-                  <span key={star} className="text-[#D4F53A] text-lg lg:text-xl">★</span>
-                ))}
-              </div>
             </div>
           </div>
         </div>
