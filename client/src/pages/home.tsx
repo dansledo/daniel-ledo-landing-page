@@ -132,10 +132,16 @@ export default function Home() {
             </div>
             
             {/* Right Column - Laptop with Card overlay */}
-            <div className="relative">
-              {/* Green card with bullet points - wider, shorter */}
-              <div className="bg-[#D4F53A]/30 border border-[#4A7C4E]/30 rounded-xl p-4 lg:p-6 mb-4 lg:absolute lg:left-0 lg:top-0 lg:w-[320px] lg:z-10">
-                <ul className="space-y-2 text-[#1A2B1F] text-sm">
+            <div className="relative w-full max-w-[550px]">
+              <img 
+                src="/laptop_section.png" 
+                alt="Laptop com gráficos" 
+                className="w-full h-auto"
+                data-testid="img-laptop"
+              />
+              {/* Text overlay on the green card area */}
+              <div className="absolute top-[8%] left-[4%] w-[52%] h-[58%] p-4 lg:p-6 flex items-start">
+                <ul className="space-y-2 text-[#1A2B1F] text-xs lg:text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
                     <span>Perde muito tempo tentando decifrar configurações complexas.</span>
@@ -153,16 +159,6 @@ export default function Home() {
                     <span>Acaba perdendo performance ao fazer alterações nas campanhas.</span>
                   </li>
                 </ul>
-              </div>
-              
-              {/* Laptop placeholder */}
-              <div 
-                className="lg:ml-auto lg:w-[400px] h-[280px] lg:h-[320px] bg-[#4A7C4E] rounded-lg flex items-center justify-center lg:mt-8"
-                data-testid="img-laptop-placeholder"
-              >
-                <span className="text-white/60 text-center px-8">
-                  [Imagem do laptop]
-                </span>
               </div>
             </div>
           </div>
