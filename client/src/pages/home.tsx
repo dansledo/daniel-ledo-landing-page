@@ -250,7 +250,7 @@ export default function Home() {
                       className="w-12 h-12 object-contain"
                     />
                   </div>
-                  <p className="text-white text-sm leading-relaxed">
+                  <p className="text-white text-sm leading-relaxed font-semibold">
                     <span className="font-bold">Faço seu orçamento render mais,</span> cortando desperdícios e gerando resultados.
                   </p>
                 </div>
