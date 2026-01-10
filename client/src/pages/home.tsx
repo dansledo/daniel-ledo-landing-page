@@ -194,92 +194,92 @@ export default function Home() {
         </div>
       </section>
       {/* Why Not Invest Section - Dark Background with Neon Icons */}
-      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#051412] relative overflow-hidden">
+      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#051412] relative overflow-hidden">
         {/* Subtle grid pattern overlay */}
         <div 
-          className="absolute inset-0 opacity-20"
+          className="absolute inset-0 opacity-30"
           style={{
-            backgroundImage: 'linear-gradient(rgba(212, 245, 58, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(212, 245, 58, 0.03) 1px, transparent 1px)',
-            backgroundSize: '50px 50px'
+            backgroundImage: 'linear-gradient(rgba(212, 245, 58, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(212, 245, 58, 0.05) 1px, transparent 1px)',
+            backgroundSize: '60px 60px'
           }}
         />
         
         <div className="max-w-6xl mx-auto relative z-10">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             {/* Left Column - Text */}
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white leading-tight mb-4">
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-white leading-[1.1] mb-3 italic">
                 Por que não<br />
                 investir em gestão<br />
                 de tráfego inteligente
               </h2>
               
-              <p className="text-xl text-[#D4F53A] italic mb-8">
+              <p className="text-lg lg:text-xl text-[#D4F53A] italic mb-6">
                 e ver seu negócio crescer<br />
                 sem desperdiçar dinheiro?
               </p>
               
-              <p className="text-base text-white/70 leading-relaxed max-w-md">
+              <p className="text-sm lg:text-base text-white/60 leading-relaxed max-w-[380px]">
                 Você não precisa mais desperdiçar dinheiro e tempo tentando adivinhar como gerenciar seus anúncios. Eu cuido de cada detalhe das suas campanhas, aplicando visão estratégica e otimizações contínuas para transformar seu investimento em leads qualificados e faturamento real.
               </p>
             </div>
             
             {/* Right Column - Icons Grid */}
             <div>
-              <div className="grid grid-cols-2 gap-8">
+              <div className="grid grid-cols-2 gap-x-8 gap-y-10">
                 {/* Icon 1 - Handshake */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4">
+                  <div className="mb-3">
                     <img 
                       src="/icon_campanhas.png" 
                       alt="Campanhas de alta performance" 
-                      className="w-14 h-14 object-contain"
+                      className="w-12 h-12 object-contain"
                     />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
-                    <span className="font-semibold">Crio campanhas de alta performance</span> que atraem leads prontos para comprar.
+                    <span className="font-bold">Crio campanhas de alta performance</span> que atraem leads prontos para comprar.
                   </p>
                 </div>
                 
                 {/* Icon 2 - Money chart */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4">
+                  <div className="mb-3">
                     <img 
                       src="/icon_orcamento.png" 
                       alt="Orçamento" 
-                      className="w-14 h-14 object-contain"
+                      className="w-12 h-12 object-contain"
                     />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
-                    <span className="font-semibold">Faço seu orçamento render mais,</span> cortando desperdícios e gerando resultados.
+                    <span className="font-bold">Faço seu orçamento render mais,</span> cortando desperdícios e gerando resultados.
                   </p>
                 </div>
                 
                 {/* Icon 3 - Optimize campaigns */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4">
+                  <div className="mb-3">
                     <img 
                       src="/icon_otimizo.png" 
                       alt="Otimizo campanhas" 
-                      className="w-14 h-14 object-contain"
+                      className="w-12 h-12 object-contain"
                     />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
-                    <span className="font-semibold">Otimizo suas campanhas</span> para aumentar resultados sem perder performance.
+                    <span className="font-bold">Otimizo suas campanhas</span> para aumentar resultados sem perder performance.
                   </p>
                 </div>
                 
                 {/* Icon 4 - Vision/Eye */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4">
+                  <div className="mb-3">
                     <img 
                       src="/icon_gerencio.png" 
                       alt="Gerencio tudo" 
-                      className="w-14 h-14 object-contain"
+                      className="w-12 h-12 object-contain"
                     />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
-                    <span className="font-semibold">Gerencio tudo para que você foque no que importa:</span> seu negócio.
+                    <span className="font-bold">Gerencio tudo para que você foque no que importa:</span> seu negócio.
                   </p>
                 </div>
               </div>
@@ -287,7 +287,7 @@ export default function Home() {
               {/* CTA Button */}
               <button 
                 data-testid="button-contact-dark"
-                className="mt-12 px-10 py-4 border-2 border-[#D4F53A] text-[#D4F53A] font-bold text-lg rounded-lg hover:bg-[#D4F53A] hover:text-[#0D1810] transition-all duration-300 shadow-[0_0_20px_rgba(212,245,58,0.3)] hover:shadow-[0_0_30px_rgba(212,245,58,0.5)]"
+                className="mt-10 px-12 py-4 border-2 border-[#D4F53A] text-[#D4F53A] font-bold text-base tracking-wide hover:bg-[#D4F53A] hover:text-[#051412] transition-all duration-300 shadow-[0_0_25px_rgba(212,245,58,0.4)] hover:shadow-[0_0_35px_rgba(212,245,58,0.6)]"
               >
                 ENTRAR EM CONTATO
               </button>
