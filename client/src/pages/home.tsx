@@ -389,7 +389,7 @@ export default function Home() {
             <p className="text-2xl lg:text-3xl text-[#051412] italic mb-2">
               Quem é
             </p>
-            <h2 className="text-5xl lg:text-6xl xl:text-7xl font-extrabold text-[#051412] tracking-tight">
+            <h2 className="text-6xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[140px] font-extrabold text-[#051412] tracking-tighter leading-none">
               Daniel Ledo?
             </h2>
           </div>
