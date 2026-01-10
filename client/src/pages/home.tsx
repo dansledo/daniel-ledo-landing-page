@@ -28,9 +28,9 @@ export default function Home() {
         />
         
         <div className="relative max-w-6xl mx-auto px-6 lg:px-16 xl:px-20 py-12 lg:py-16 xl:py-20">
-          <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-12">
             {/* Text Content */}
-            <div className="z-10 text-left">
+            <div className="z-10 text-left flex-shrink-0">
               <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.12] mb-5 lg:mb-6 italic">
                 Venda mais todos<br />
                 os dias com anúncios<br />
