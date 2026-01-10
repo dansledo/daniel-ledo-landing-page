@@ -462,9 +462,11 @@ export default function Home() {
                 className="w-full max-w-[380px] h-[400px] lg:h-[450px] bg-[#D4F53A] rounded-sm flex items-end justify-center overflow-hidden"
                 data-testid="img-daniel-about"
               >
-                <span className="text-[#1A2B1F]/40 text-center px-8 mb-20">
-                  [Foto do Daniel Ledo]
-                </span>
+                <img 
+                  src="/attached_assets/DANIEL_SESSÃO_06_1768044247048.png" 
+                  alt="Daniel Ledo" 
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
               
               <button 
