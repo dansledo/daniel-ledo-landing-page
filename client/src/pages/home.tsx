@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[#F5F5F0]">
       {/* Hero Section */}
-      <section className="relative min-h-[600px] lg:min-h-[700px] overflow-hidden">
+      <section className="relative overflow-hidden">
         {/* Background gradient - pastel blue/green/yellow */}
         <div 
           className="absolute inset-0"
