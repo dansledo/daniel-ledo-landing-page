@@ -116,8 +116,8 @@ export default function Home() {
               <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-tight mb-6">
                 Gerenciar as<br />
                 campanhas sozinho<br />
-                <span className="text-[#051412]">têm sido confuso</span><br />
-                <span className="text-[#051412]">e desgastante?</span>
+                <span className="text-[#051412] font-semibold">têm sido confuso</span><br />
+                <span className="text-[#051412] font-semibold">e desgastante?</span>
               </h2>
               
               <p className="text-base lg:text-lg text-[#051412] leading-relaxed mb-4">
