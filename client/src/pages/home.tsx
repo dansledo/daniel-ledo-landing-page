@@ -103,7 +103,7 @@ export default function Home() {
             </div>
             
             {/* Hero Image - Diamond with photo */}
-            <div className="relative flex justify-center lg:justify-center items-center">
+            <div className="relative flex justify-center lg:justify-start items-center">
               <img 
                 src="/daniel_hero.png" 
                 alt="Daniel Ledo" 
