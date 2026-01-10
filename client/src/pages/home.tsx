@@ -156,11 +156,11 @@ export default function Home() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Fica confuso ao analisar as métricas das plataformas.</span>
+                    <span className="font-semibold">Fica confuso ao analisar as métricas das plataformas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Não sabe muito bem como otimizar as campanhas.</span>
+                    <span className="font-semibold">Não sabe muito bem como otimizar as campanhas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
