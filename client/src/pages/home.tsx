@@ -73,7 +73,7 @@ export default function Home() {
               <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#051412] leading-[1.15] mb-4">
                 <span className="italic">Já investiu muito</span><br />
                 <span className="italic">em campanhas</span><br />
-                <span className="text-[#4A7C4E] italic">que não deram</span><br />
+                <span className="italic text-[#051412]">que não deram</span><br />
                 <span className="italic text-[#051412]">resultados?</span>
               </h2>
               
@@ -116,8 +116,8 @@ export default function Home() {
               <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-tight mb-6">
                 Gerenciar as<br />
                 campanhas sozinho<br />
-                <span className="text-[#4A7C4E]">têm sido confuso</span><br />
-                <span className="text-[#4A7C4E]">e desgastante?</span>
+                <span className="text-[#051412]">têm sido confuso</span><br />
+                <span className="text-[#051412]">e desgastante?</span>
               </h2>
               
               <p className="text-base lg:text-lg text-[#051412] leading-relaxed mb-4">
