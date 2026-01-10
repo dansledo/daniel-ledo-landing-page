@@ -36,6 +36,19 @@ export default function Home() {
     return /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email);
   };
 
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>, nextFieldId: string | null) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      if (nextFieldId) {
+        const nextField = document.getElementById(nextFieldId);
+        if (nextField) nextField.focus();
+      } else {
+        const form = e.currentTarget.form;
+        if (form) form.requestSubmit();
+      }
+    }
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name || !formData.email || !formData.phone || !formData.business || !formData.traffic) {
@@ -532,30 +545,36 @@ export default function Home() {
           <form onSubmit={handleSubmit} className="space-y-4">
             <input
               type="text"
+              id="field-name"
               data-testid="input-name"
               placeholder="Nome"
               value={formData.name}
               onChange={(e) => handleNameChange(e.target.value)}
+              onKeyDown={(e) => handleKeyDown(e, "field-email")}
               required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
             <input
               type="email"
+              id="field-email"
               data-testid="input-email"
               placeholder="Email"
               value={formData.email}
               onChange={(e) => handleEmailChange(e.target.value)}
+              onKeyDown={(e) => handleKeyDown(e, "field-phone")}
               required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
             <input
               type="tel"
+              id="field-phone"
               data-testid="input-phone"
-              placeholder="Telefone (xx) xxxxx-xxxx"
+              placeholder="Telefone"
               value={formData.phone}
               onChange={(e) => handlePhoneChange(e.target.value)}
+              onKeyDown={(e) => handleKeyDown(e, "field-business")}
               maxLength={16}
               required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
@@ -563,20 +582,24 @@ export default function Home() {
             
             <input
               type="text"
+              id="field-business"
               data-testid="input-business"
               placeholder="Qual é sua área de atuação?"
               value={formData.business}
               onChange={(e) => setFormData({...formData, business: e.target.value})}
+              onKeyDown={(e) => handleKeyDown(e, "field-traffic")}
               required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
             <input
               type="text"
+              id="field-traffic"
               data-testid="input-traffic"
               placeholder="Já investe em tráfego pago?"
               value={formData.traffic}
               onChange={(e) => setFormData({...formData, traffic: e.target.value})}
+              onKeyDown={(e) => handleKeyDown(e, null)}
               required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
