@@ -64,7 +64,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Problems Section - Green Background */}
       <section className="py-8 lg:py-10 px-6 lg:px-16 xl:px-20 bg-[#D4F53A]">
         <div className="max-w-6xl mx-auto">
@@ -108,9 +107,8 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Managing Campaigns Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
+      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Left Column - Text */}
@@ -170,7 +168,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Why Not Invest Section - Dark Background with Neon Icons */}
       <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#0D1810] relative overflow-hidden">
         {/* Subtle grid pattern overlay */}
@@ -279,7 +276,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Section Divider - Straight line with small bubble around circle */}
       <div className="relative h-[100px] overflow-visible">
         {/* Top part - dark background */}
@@ -331,7 +327,6 @@ export default function Home() {
           </div>
         </div>
       </div>
-
       {/* Testimonials Section */}
       <section className="pt-12 pb-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
         <div className="max-w-6xl mx-auto">
@@ -401,7 +396,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* About Daniel Section */}
       <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
         <div className="max-w-6xl mx-auto">
@@ -458,7 +452,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* CTA Section */}
       <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
         <div className="max-w-6xl mx-auto">
@@ -498,7 +491,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Form Section - Dark Green */}
       <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#1A2B1F]">
         <div className="max-w-3xl mx-auto text-center">
@@ -578,7 +570,6 @@ export default function Home() {
           </form>
         </div>
       </section>
-
       {/* Footer */}
       <footer className="py-8 px-6 lg:px-8 bg-[#151F18]">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
