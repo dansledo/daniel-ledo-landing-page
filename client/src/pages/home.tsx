@@ -133,15 +133,44 @@ export default function Home() {
             
             {/* Right Column - Laptop with Card overlay */}
             <div className="relative w-full max-w-[550px]">
+              {/* Desktop Image */}
               <img 
                 src="/laptop_section.png" 
                 alt="Laptop com gráficos" 
-                className="w-full h-auto"
-                data-testid="img-laptop"
+                className="hidden lg:block w-full h-auto"
+                data-testid="img-laptop-desktop"
               />
-              {/* Text overlay on the green card area */}
-              <div className="absolute top-[8%] left-[4%] w-[52%] h-[58%] p-4 lg:p-6 flex items-start">
-                <ul className="space-y-2 text-[#1A2B1F] text-xs lg:text-sm">
+              {/* Mobile Image */}
+              <img 
+                src="/laptop_section_mobile.png" 
+                alt="Laptop com gráficos" 
+                className="lg:hidden w-full h-auto"
+                data-testid="img-laptop-mobile"
+              />
+              {/* Text overlay - Desktop positioning */}
+              <div className="hidden lg:flex absolute top-[8%] left-[4%] w-[52%] h-[58%] p-6 items-start">
+                <ul className="space-y-2 text-[#1A2B1F] text-sm">
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Perde muito tempo tentando decifrar configurações complexas.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Fica confuso ao analisar as métricas das plataformas.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Não sabe muito bem como otimizar as campanhas.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold mt-0.5">•</span>
+                    <span>Acaba perdendo performance ao fazer alterações nas campanhas.</span>
+                  </li>
+                </ul>
+              </div>
+              {/* Text overlay - Mobile positioning */}
+              <div className="lg:hidden absolute top-[4%] left-[6%] w-[88%] h-[42%] p-4 flex items-start">
+                <ul className="space-y-2 text-[#1A2B1F] text-xs">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
                     <span>Perde muito tempo tentando decifrar configurações complexas.</span>
