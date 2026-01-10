@@ -301,13 +301,15 @@ export default function Home() {
         <div className="h-[40px] lg:h-[50px] bg-[#051412]"></div>
         {/* Bottom half - light background */}
         <div className="h-[40px] lg:h-[50px] bg-[#dfeaeb]"></div>
-        {/* Image centered on the line */}
-        <div className="absolute inset-0 flex items-center justify-center">
-          <img 
-            src="/divider_curve.png" 
-            alt="Divider" 
-            className="h-[80px] lg:h-[100px] object-contain"
-          />
+        {/* Image aligned left on desktop */}
+        <div className="absolute inset-0 flex items-center justify-center lg:justify-start lg:px-16 xl:px-20">
+          <div className="lg:max-w-6xl lg:w-full lg:mx-auto">
+            <img 
+              src="/divider_curve.png" 
+              alt="Divider" 
+              className="h-[80px] lg:h-[100px] object-contain"
+            />
+          </div>
         </div>
       </div>
       {/* Testimonials Section */}
