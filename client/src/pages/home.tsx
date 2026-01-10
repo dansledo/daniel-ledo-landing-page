@@ -492,7 +492,7 @@ export default function Home() {
         </div>
       </section>
       {/* Form Section - Dark Green */}
-      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#1A2B1F]">
+      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#051412]">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white mb-4">
             Preencha o formulário e ganhe uma{" "}
