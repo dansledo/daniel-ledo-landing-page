@@ -382,7 +382,7 @@ export default function Home() {
           </div>
           
           <div className="flex justify-center">
-            <div className="grid md:grid-cols-2 gap-12 lg:gap-24 xl:gap-32">
+            <div className="grid md:grid-cols-2 gap-8 lg:gap-16">
               {/* Testimonial 1 */}
               <div className="text-left">
                 {/* Video Placeholder - 9:16 aspect ratio */}
