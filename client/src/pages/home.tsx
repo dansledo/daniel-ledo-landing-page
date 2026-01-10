@@ -84,7 +84,7 @@ export default function Home() {
             </div>
             
             {/* Right Column - Card with bullet points */}
-            <div className="bg-[#D5E3E5] rounded-lg p-5 lg:p-6 lg:max-w-[400px]">
+            <div className="rounded-lg p-5 lg:p-6 lg:max-w-[400px] bg-[#dfeaeb]">
               <ul className="space-y-2 text-[#1A2B1F] text-sm">
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
@@ -476,7 +476,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Social Media Icons - Divider between sections */}
       <div className="relative">
         {/* Top half - light background */}
@@ -492,7 +491,6 @@ export default function Home() {
           />
         </div>
       </div>
-
       {/* Form Section - Dark Green */}
       <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#051412]">
         <div className="max-w-3xl mx-auto text-center">
