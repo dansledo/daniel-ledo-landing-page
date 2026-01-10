@@ -44,12 +44,14 @@ export default function Home() {
                 real, <span className="font-bold not-italic underline decoration-[#051412] underline-offset-4">sem desperdício de dinheiro.</span>
               </p>
               
-              <button 
-                data-testid="button-hero-cta"
-                className="inline-flex items-center bg-[#D4F53A] text-[#051412] px-8 py-4 font-bold text-sm tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
-              >
-                ENTRAR EM CONTATO
-              </button>
+              <div className="text-left">
+                <button 
+                  data-testid="button-hero-cta"
+                  className="bg-[#D4F53A] text-[#051412] px-8 py-4 font-bold text-sm tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
+                >
+                  ENTRAR EM CONTATO
+                </button>
+              </div>
             </div>
             
             {/* Hero Image - Diamond with photo */}
