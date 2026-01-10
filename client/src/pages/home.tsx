@@ -152,7 +152,7 @@ export default function Home() {
                 <ul className="space-y-2 text-[#051412] text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Perde muito tempo tentando decifrar configurações complexas.</span>
+                    <span className="font-semibold">Perde muito tempo tentando decifrar configurações complexas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
