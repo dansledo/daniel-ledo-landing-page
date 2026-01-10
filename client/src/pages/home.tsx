@@ -237,7 +237,7 @@ export default function Home() {
                     />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
-                    <span className="font-bold">Crio campanhas de alta performance</span> que atraem leads prontos para comprar.
+                    <span className="font-normal">Crio campanhas de alta performance</span> que atraem leads prontos para comprar.
                   </p>
                 </div>
                 
