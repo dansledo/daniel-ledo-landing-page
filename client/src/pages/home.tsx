@@ -7,11 +7,45 @@ export default function Home() {
     email: "",
     phone: "",
     business: "",
-    budget: ""
+    traffic: ""
   });
+
+  const formatPhone = (value: string) => {
+    const numbers = value.replace(/\D/g, "");
+    if (numbers.length <= 2) return numbers;
+    if (numbers.length <= 7) return `(${numbers.slice(0, 2)}) ${numbers.slice(2)}`;
+    if (numbers.length <= 11) return `(${numbers.slice(0, 2)}) ${numbers.slice(2, 7)}-${numbers.slice(7)}`;
+    return `(${numbers.slice(0, 2)}) ${numbers.slice(2, 7)}-${numbers.slice(7, 11)}`;
+  };
+
+  const handleNameChange = (value: string) => {
+    const filtered = value.replace(/[^a-zA-ZÀ-ÿ\s]/g, "");
+    setFormData({ ...formData, name: filtered });
+  };
+
+  const handleEmailChange = (value: string) => {
+    setFormData({ ...formData, email: value.toLowerCase() });
+  };
+
+  const handlePhoneChange = (value: string) => {
+    const formatted = formatPhone(value);
+    setFormData({ ...formData, phone: formatted });
+  };
+
+  const isEmailValid = (email: string) => {
+    return /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email);
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (!formData.name || !formData.email || !formData.phone || !formData.business || !formData.traffic) {
+      alert("Por favor, preencha todos os campos.");
+      return;
+    }
+    if (!isEmailValid(formData.email)) {
+      alert("Por favor, insira um email válido.");
+      return;
+    }
     console.log("Form submitted:", formData);
   };
 
@@ -501,7 +535,8 @@ export default function Home() {
               data-testid="input-name"
               placeholder="Nome"
               value={formData.name}
-              onChange={(e) => setFormData({...formData, name: e.target.value})}
+              onChange={(e) => handleNameChange(e.target.value)}
+              required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
@@ -510,16 +545,19 @@ export default function Home() {
               data-testid="input-email"
               placeholder="Email"
               value={formData.email}
-              onChange={(e) => setFormData({...formData, email: e.target.value})}
+              onChange={(e) => handleEmailChange(e.target.value)}
+              required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
             <input
               type="tel"
               data-testid="input-phone"
-              placeholder="Telefone"
+              placeholder="Telefone (xx) xxxxx-xxxx"
               value={formData.phone}
-              onChange={(e) => setFormData({...formData, phone: e.target.value})}
+              onChange={(e) => handlePhoneChange(e.target.value)}
+              maxLength={16}
+              required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
@@ -529,6 +567,7 @@ export default function Home() {
               placeholder="Qual é sua área de atuação?"
               value={formData.business}
               onChange={(e) => setFormData({...formData, business: e.target.value})}
+              required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
@@ -536,6 +575,9 @@ export default function Home() {
               type="text"
               data-testid="input-traffic"
               placeholder="Já investe em tráfego pago?"
+              value={formData.traffic}
+              onChange={(e) => setFormData({...formData, traffic: e.target.value})}
+              required
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
