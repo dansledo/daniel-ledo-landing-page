@@ -282,7 +282,7 @@ export default function Home() {
         <div className="absolute inset-x-0 top-0 h-[50px] bg-[#0D1810]"></div>
         
         {/* Bottom part - light background */}
-        <div className="absolute inset-x-0 bottom-0 h-[50px] bg-[#E6EAEB]"></div>
+        <div className="absolute inset-x-0 bottom-0 h-[50px] bg-[#dfeaeb]"></div>
         
         {/* SVG divider - Desktop version */}
         <svg 
@@ -294,7 +294,7 @@ export default function Home() {
           <rect x="0" y="0" width="1440" height="50" fill="#0D1810"/>
           <path 
             d="M0 100 L0 50 L200 50 Q230 50 240 35 Q260 5 300 5 Q340 5 360 35 Q370 50 400 50 L1440 50 L1440 100 Z" 
-            fill="#E6EAEB"
+            fill="#dfeaeb"
           />
         </svg>
         
@@ -308,13 +308,13 @@ export default function Home() {
           <rect x="0" y="0" width="400" height="50" fill="#0D1810"/>
           <path 
             d="M0 100 L0 50 L40 50 Q52 50 58 40 Q68 18 90 18 Q112 18 122 40 Q128 50 140 50 L400 50 L400 100 Z" 
-            fill="#E6EAEB"
+            fill="#dfeaeb"
           />
         </svg>
         
         {/* Circular button with arrow - aligned left */}
         <div className="absolute left-[22.5%] md:left-[20.8%] top-[25px] -translate-x-1/2 z-10">
-          <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#E6EAEB] flex items-center justify-center">
+          <div className="w-14 h-14 rounded-full border-2 border-[#1A2B1F] bg-[#dfeaeb] flex items-center justify-center">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path 
                 d="M10 4L10 16M10 16L5 11M10 16L15 11" 
@@ -397,7 +397,7 @@ export default function Home() {
         </div>
       </section>
       {/* About Daniel Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
+      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
           {/* Title */}
           <div className="mb-8 lg:mb-12">
@@ -453,7 +453,7 @@ export default function Home() {
         </div>
       </section>
       {/* CTA Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
+      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
           {/* Top row - Title and description */}
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 mb-8">
