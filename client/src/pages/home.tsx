@@ -52,35 +52,14 @@ export default function Home() {
               </button>
             </div>
             
-            {/* Hero Image - Diamond shape with multiple borders */}
+            {/* Hero Image - Diamond with photo */}
             <div className="relative flex justify-center lg:justify-end">
-              <div className="relative w-[320px] h-[320px] lg:w-[380px] lg:h-[380px]">
-                {/* Outer decorative borders - rotated 45deg */}
-                <div 
-                  className="absolute inset-0 border-2 border-[#B8D4A8] rounded-[40px] lg:rounded-[50px]"
-                  style={{ transform: 'rotate(45deg) scale(1.12)' }}
-                />
-                <div 
-                  className="absolute inset-0 border-2 border-[#C8E4B8]/60 rounded-[40px] lg:rounded-[50px]"
-                  style={{ transform: 'rotate(45deg) scale(1.06)' }}
-                />
-                
-                {/* Main diamond container - rotated 45deg */}
-                <div 
-                  className="absolute inset-0 rounded-[35px] lg:rounded-[45px] overflow-hidden border-4 border-[#9CC88A]"
-                  style={{ transform: 'rotate(45deg)' }}
-                />
-                
-                {/* Photo - stays upright, not rotated */}
-                <div 
-                  className="absolute inset-0 flex items-end justify-center"
-                  data-testid="img-hero-daniel"
-                >
-                  <span className="text-[#1A2B1F]/30 text-center text-sm mb-8">
-                    [Foto Daniel]
-                  </span>
-                </div>
-              </div>
+              <img 
+                src="/attached_assets/DANIEL_1768044471365.png" 
+                alt="Daniel Ledo" 
+                className="w-[320px] h-[320px] lg:w-[400px] lg:h-[400px] object-contain"
+                data-testid="img-hero-daniel"
+              />
             </div>
           </div>
         </div>
