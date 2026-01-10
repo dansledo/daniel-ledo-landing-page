@@ -381,45 +381,43 @@ export default function Home() {
             </h2>
           </div>
           
-          <div className="flex justify-center">
-            <div className="grid md:grid-cols-2 gap-12 lg:gap-24 xl:gap-32">
-              {/* Testimonial 1 */}
-              <div className="text-left">
-                {/* Video Placeholder - 9:16 aspect ratio */}
-                <div 
-                  className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
-                  data-testid="video-testimonial-1"
-                >
-                  {/* Vimeo video will be embedded here */}
-                </div>
-                
-                <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
-                  Daniel Penisi - Agência ZH8
-                </h4>
-                
-                <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
-                  A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
-                </p>
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+            {/* Testimonial 1 */}
+            <div>
+              {/* Video Placeholder - 9:16 aspect ratio */}
+              <div 
+                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
+                data-testid="video-testimonial-1"
+              >
+                {/* Vimeo video will be embedded here */}
               </div>
               
-              {/* Testimonial 2 */}
-              <div className="text-left">
-                {/* Video Placeholder - 9:16 aspect ratio */}
-                <div 
-                  className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
-                  data-testid="video-testimonial-2"
-                >
-                  {/* Vimeo video will be embedded here */}
-                </div>
-                
-                <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
-                  Jorge Santos - Jorge Design
-                </h4>
-                
-                <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
-                  Jorge assina identidades visuais para eventos presenciais, do conceito ao key visual, sinalização e materiais, tudo alinhado para sua marca se destacar no dia e permanecer na memória.
-                </p>
+              <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
+                Daniel Penisi - Agência ZH8
+              </h4>
+              
+              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
+                A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
+              </p>
+            </div>
+            
+            {/* Testimonial 2 */}
+            <div>
+              {/* Video Placeholder - 9:16 aspect ratio */}
+              <div 
+                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
+                data-testid="video-testimonial-2"
+              >
+                {/* Vimeo video will be embedded here */}
               </div>
+              
+              <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
+                Jorge Santos - Jorge Design
+              </h4>
+              
+              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
+                Jorge assina identidades visuais para eventos presenciais, do conceito ao key visual, sinalização e materiais, tudo alinhado para sua marca se destacar no dia e permanecer na memória.
+              </p>
             </div>
           </div>
         </div>
