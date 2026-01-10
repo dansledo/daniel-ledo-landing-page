@@ -463,7 +463,7 @@ export default function Home() {
                 data-testid="img-daniel-about"
               >
                 <img 
-                  src="/attached_assets/DANIEL_SESSÃO_06_1768044247048.png" 
+                  src="/attached_assets/DANIEL_SESSÃO_06_1768044396550.png" 
                   alt="Daniel Ledo" 
                   className="w-full h-full object-cover object-top"
                 />
