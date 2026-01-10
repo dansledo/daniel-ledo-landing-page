@@ -27,18 +27,18 @@ export default function Home() {
           }}
         />
         
-        <div className="relative max-w-6xl mx-auto px-6 lg:px-16 xl:px-20 py-16 lg:py-20">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        <div className="relative max-w-6xl mx-auto px-6 lg:px-16 xl:px-20 py-12 lg:py-16 xl:py-20">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-8 items-center">
             {/* Text Content */}
             <div className="z-10">
-              <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.15] mb-6 italic">
+              <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.12] mb-5 lg:mb-6 italic">
                 Venda mais todos<br />
                 os dias com anúncios<br />
                 online que realmente<br />
                 funcionam
               </h1>
               
-              <p className="text-base lg:text-lg text-[#051412] mb-8 max-w-sm italic">
+              <p className="text-base lg:text-lg text-[#051412] mb-6 lg:mb-8 max-w-sm italic leading-relaxed">
                 Transforme seu investimento<br />
                 em anúncios em faturamento<br />
                 real, <span className="font-bold not-italic underline decoration-[#051412] underline-offset-4">sem desperdício de dinheiro.</span>
@@ -57,7 +57,7 @@ export default function Home() {
               <img 
                 src="/daniel_hero.png" 
                 alt="Daniel Ledo" 
-                className="w-[320px] h-[320px] lg:w-[400px] lg:h-[400px] object-contain"
+                className="w-[280px] h-[280px] lg:w-[360px] lg:h-[360px] xl:w-[400px] xl:h-[400px] object-contain"
                 data-testid="img-hero-daniel"
               />
             </div>
@@ -65,42 +65,42 @@ export default function Home() {
         </div>
       </section>
       {/* Problems Section - Green Background */}
-      <section className="py-12 lg:py-16 px-6 lg:px-16 xl:px-20 bg-[#d3f76d]">
+      <section className="py-10 lg:py-14 px-6 lg:px-16 xl:px-20 bg-[#d3f76d]">
         <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             {/* Left Column - Main Text */}
             <div className="flex-shrink-0">
-              <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#051412] leading-[1.15] mb-4">
+              <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#051412] leading-[1.12] mb-5">
                 <span className="italic font-semibold">Já investiu muito</span><br />
                 <span className="italic font-semibold">em campanhas</span><br />
                 <span className="italic text-[#051412]">que não deram</span><br />
                 <span className="italic text-[#051412]">resultados?</span>
               </h2>
               
-              <p className="text-sm lg:text-base text-[#051412] leading-relaxed max-w-[280px]">
+              <p className="text-sm lg:text-base text-[#051412] leading-relaxed max-w-[300px]">
                 Se você já investiu em campanhas online e não viu retorno, sabe como isso é frustrante. Muitos negócios{" "}
                 <span className="underline decoration-[#051412] underline-offset-2">enfrentam os mesmos desafios...</span>
               </p>
             </div>
             
             {/* Right Column - Card with bullet points */}
-            <div className="rounded-lg p-5 lg:p-6 lg:max-w-[400px] bg-[#dfeaeb]">
-              <ul className="space-y-2 text-[#051412] text-sm">
-                <li className="flex items-start gap-2">
-                  <span className="font-bold mt-0.5">•</span>
-                  <span className="font-semibold">Chegada de pessoas curiosas <span className="font-semibold">que nunca fecham.</span></span>
+            <div className="rounded-lg p-6 lg:p-8 lg:max-w-[420px] bg-[#dfeaeb]">
+              <ul className="space-y-3 text-[#051412] text-sm lg:text-base">
+                <li className="flex items-start gap-3">
+                  <span className="font-bold mt-0.5 text-[#051412]">•</span>
+                  <span className="font-semibold leading-relaxed">Chegada de pessoas curiosas que nunca fecham.</span>
                 </li>
-                <li className="flex items-start gap-2">
-                  <span className="font-bold mt-0.5">•</span>
-                  <span><span className="font-semibold">Leads de regiões que você não atende.</span></span>
+                <li className="flex items-start gap-3">
+                  <span className="font-bold mt-0.5 text-[#051412]">•</span>
+                  <span className="font-semibold leading-relaxed">Leads de regiões que você não atende.</span>
                 </li>
-                <li className="flex items-start gap-2">
-                  <span className="font-bold mt-0.5">•</span>
-                  <span><span className="font-semibold">Pessoas que buscam por soluções que você não oferece.</span></span>
+                <li className="flex items-start gap-3">
+                  <span className="font-bold mt-0.5 text-[#051412]">•</span>
+                  <span className="font-semibold leading-relaxed">Pessoas que buscam por soluções que você não oferece.</span>
                 </li>
-                <li className="flex items-start gap-2">
-                  <span className="font-bold mt-0.5">•</span>
-                  <span><span className="font-semibold">Fornecedores que gastam a verba do seu anúncio para te prospectar.</span></span>
+                <li className="flex items-start gap-3">
+                  <span className="font-bold mt-0.5 text-[#051412]">•</span>
+                  <span className="font-semibold leading-relaxed">Fornecedores que gastam a verba do seu anúncio para te prospectar.</span>
                 </li>
               </ul>
             </div>
@@ -108,27 +108,29 @@ export default function Home() {
         </div>
       </section>
       {/* Managing Campaigns Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
+      <section className="py-14 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
             {/* Left Column - Text */}
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-tight mb-6">
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-[1.1] mb-6 lg:mb-8">
                 Gerenciar as<br />
                 campanhas sozinho<br />
                 <span className="text-[#051412] font-semibold">têm sido confuso</span><br />
                 <span className="text-[#051412] font-semibold">e desgastante?</span>
               </h2>
               
-              <p className="text-base lg:text-lg text-[#051412] leading-relaxed mb-4">
-                Muitos negócios já descobriram que apenas{" "}
-                <span className="underline decoration-[#051412] underline-offset-2">investir em anúncios não é suficiente.</span>
-              </p>
-              
-              <p className="text-base lg:text-lg text-[#051412] leading-relaxed">
-                Sem experiência e estratégia, tentar gerenciar suas próprias campanhas pode acabar custando tempo, dinheiro e{" "}
-                <span className="underline decoration-[#051412] underline-offset-2">oportunidades de vendas.</span>
-              </p>
+              <div className="space-y-4">
+                <p className="text-base lg:text-lg text-[#051412] leading-relaxed">
+                  Muitos negócios já descobriram que apenas{" "}
+                  <span className="underline decoration-[#051412] underline-offset-2">investir em anúncios não é suficiente.</span>
+                </p>
+                
+                <p className="text-base lg:text-lg text-[#051412] leading-relaxed">
+                  Sem experiência e estratégia, tentar gerenciar suas próprias campanhas pode acabar custando tempo, dinheiro e{" "}
+                  <span className="underline decoration-[#051412] underline-offset-2">oportunidades de vendas.</span>
+                </p>
+              </div>
             </div>
             
             {/* Right Column - Laptop with Card overlay */}
@@ -313,68 +315,68 @@ export default function Home() {
         </div>
       </div>
       {/* Testimonials Section */}
-      <section className="pt-12 pb-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
+      <section className="pt-10 lg:pt-14 pb-16 lg:pb-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
-          <div className="text-left mb-12">
-            <p className="text-lg lg:text-xl text-[#051412] mb-1 italic">
+          <div className="text-left mb-10 lg:mb-14">
+            <p className="text-base lg:text-lg text-[#051412] mb-1 italic">
               Como eu sempre digo:
             </p>
-            <p className="text-xl lg:text-2xl text-[#051412] italic underline decoration-[#051412] underline-offset-4 mb-6">
+            <p className="text-lg lg:text-xl text-[#051412] italic underline decoration-[#051412] underline-offset-4 mb-5 lg:mb-6">
               "Quem anuncia não fica sem cliente"
             </p>
-            <h2 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-tight">
+            <h2 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.1]">
               Veja a opinião de quem<br />
               já provou isso na prática
             </h2>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
             {/* Testimonial 1 */}
-            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#051412]/5">
-              <div className="flex items-center gap-4 mb-6">
+            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5">
+              <div className="flex items-center gap-4 mb-5">
                 <div 
-                  className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
+                  className="w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center flex-shrink-0"
                   data-testid="img-testimonial-1"
                 >
                   <span className="text-[#051412]/40 text-xs">Foto</span>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#051412]">Daniel Penisi - Agência ZH8</h4>
+                  <h4 className="font-bold text-[#051412] text-sm lg:text-base">Daniel Penisi - Agência ZH8</h4>
                 </div>
               </div>
               
-              <p className="text-[#051412]/80 leading-relaxed text-sm">
+              <p className="text-[#051412]/80 leading-relaxed text-sm lg:text-base">
                 A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
               </p>
               
-              <div className="mt-6 flex gap-1">
+              <div className="mt-5 flex gap-1">
                 {[1,2,3,4,5].map((star) => (
-                  <span key={star} className="text-[#D4F53A] text-xl">★</span>
+                  <span key={star} className="text-[#D4F53A] text-lg lg:text-xl">★</span>
                 ))}
               </div>
             </div>
             
             {/* Testimonial 2 */}
-            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#051412]/5">
-              <div className="flex items-center gap-4 mb-6">
+            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5">
+              <div className="flex items-center gap-4 mb-5">
                 <div 
-                  className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
+                  className="w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center flex-shrink-0"
                   data-testid="img-testimonial-2"
                 >
                   <span className="text-[#051412]/40 text-xs">Foto</span>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#051412]">Jorge Santos - Jorge Design</h4>
+                  <h4 className="font-bold text-[#051412] text-sm lg:text-base">Jorge Santos - Jorge Design</h4>
                 </div>
               </div>
               
-              <p className="text-[#051412]/80 leading-relaxed text-sm">
+              <p className="text-[#051412]/80 leading-relaxed text-sm lg:text-base">
                 Jorge assina identidades visuais para eventos presenciais, do conceito ao key visual, sinalização e materiais, tudo alinhado para sua marca se destacar no dia e permanecer na memória.
               </p>
               
-              <div className="mt-6 flex gap-1">
+              <div className="mt-5 flex gap-1">
                 {[1,2,3,4,5].map((star) => (
-                  <span key={star} className="text-[#D4F53A] text-xl">★</span>
+                  <span key={star} className="text-[#D4F53A] text-lg lg:text-xl">★</span>
                 ))}
               </div>
             </div>
@@ -382,22 +384,22 @@ export default function Home() {
         </div>
       </section>
       {/* About Daniel Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
+      <section className="py-12 lg:py-16 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
           {/* Title */}
-          <div className="mb-8 lg:mb-12">
-            <p className="text-2xl lg:text-3xl text-[#051412] italic mb-2">
+          <div className="mb-10 lg:mb-14">
+            <p className="text-xl lg:text-2xl text-[#051412] italic mb-1">
               Quem é
             </p>
-            <h2 className="text-6xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[140px] font-extrabold text-[#051412] tracking-tighter leading-none">
+            <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[120px] font-extrabold text-[#051412] tracking-tighter leading-[0.95]">
               Daniel Ledo?
             </h2>
           </div>
           
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
             {/* Left - Text Content */}
-            <div className="space-y-6 text-[#051412]">
-              <p className="text-base lg:text-lg leading-relaxed font-semibold">
+            <div className="space-y-5 text-[#051412]">
+              <p className="text-base lg:text-lg leading-relaxed">
                 <span className="font-semibold">Prazer, eu sou o Daniel Ledo. Tenho 27 anos, sou de São Paulo e trabalho como gestor de tráfego especializado em Google Ads e Meta Ads.</span> Ao longo da minha trajetória já investi mais de 10 milhões de reais em tráfego pago.
               </p>
               
@@ -417,7 +419,7 @@ export default function Home() {
             {/* Right - Photo and Button */}
             <div className="flex flex-col items-center lg:items-end">
               <div 
-                className="w-full max-w-[380px] h-[400px] lg:h-[450px] rounded-sm flex items-end justify-center overflow-hidden"
+                className="w-full max-w-[360px] h-[380px] lg:h-[420px] rounded-sm flex items-end justify-center overflow-hidden"
                 data-testid="img-daniel-about"
               >
                 <img 
@@ -429,7 +431,7 @@ export default function Home() {
               
               <button 
                 data-testid="button-contact-about"
-                className="mt-6 w-full max-w-[380px] bg-[#D4F53A] border-2 border-[#051412] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
+                className="mt-5 w-full max-w-[360px] bg-[#D4F53A] border-2 border-[#051412] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
               >
                 ENTRAR EM CONTATO
               </button>
@@ -438,12 +440,12 @@ export default function Home() {
         </div>
       </section>
       {/* CTA Section */}
-      <section className="py-16 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
+      <section className="py-12 lg:py-16 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
           {/* Top row - Title and description */}
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 mb-8">
+          <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 mb-6 lg:mb-8">
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-tight">
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-[1.1]">
                 Pronto para vender<br />
                 mais todos os dias<br />
                 com anúncios online?
@@ -458,17 +460,17 @@ export default function Home() {
           </div>
           
           {/* Bottom row - Dark CTA card */}
-          <div className="rounded-2xl lg:rounded-3xl p-8 lg:p-12 bg-[#051412]">
-            <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+          <div className="rounded-2xl lg:rounded-3xl p-6 lg:p-10 bg-[#051412]">
+            <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
               <div>
-                <h3 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#D4F53A] leading-tight">
+                <h3 className="text-2xl lg:text-3xl xl:text-4xl font-extrabold text-[#D4F53A] leading-[1.1]">
                   Agora é ganhar<br />
                   <span className="italic">ou ganhar!</span>
                 </h3>
               </div>
               
               <div>
-                <p className="text-white/90 text-base lg:text-lg leading-relaxed">
+                <p className="text-white/90 text-sm lg:text-base leading-relaxed">
                   Chega de cliques irrelevantes, tempo perdido tentando aprender sozinho, campanhas sem estratégia e resultados incertos.
                 </p>
               </div>
