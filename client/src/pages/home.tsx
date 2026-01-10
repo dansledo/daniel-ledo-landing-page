@@ -71,7 +71,7 @@ export default function Home() {
             {/* Left Column - Main Text */}
             <div className="flex-shrink-0">
               <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#051412] leading-[1.15] mb-4">
-                <span className="italic">Já investiu muito</span><br />
+                <span className="italic font-semibold">Já investiu muito</span><br />
                 <span className="italic font-semibold">em campanhas</span><br />
                 <span className="italic text-[#051412]">que não deram</span><br />
                 <span className="italic text-[#051412]">resultados?</span>
