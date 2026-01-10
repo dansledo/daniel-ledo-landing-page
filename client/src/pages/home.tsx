@@ -438,7 +438,7 @@ export default function Home() {
             {/* Right - Photo and Button */}
             <div className="flex flex-col items-center lg:items-end">
               <div 
-                className="w-full max-w-[380px] h-[400px] lg:h-[450px] bg-[#D4F53A] rounded-sm flex items-end justify-center overflow-hidden"
+                className="w-full max-w-[380px] h-[400px] lg:h-[450px] rounded-sm flex items-end justify-center overflow-hidden"
                 data-testid="img-daniel-about"
               >
                 <img 
