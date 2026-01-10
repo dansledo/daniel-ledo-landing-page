@@ -88,7 +88,7 @@ export default function Home() {
               <ul className="space-y-2 text-[#051412] text-sm">
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
-                  <span>Chegada de pessoas curiosas <span className="font-semibold">que nunca fecham.</span></span>
+                  <span className="font-semibold">Chegada de pessoas curiosas <span className="font-semibold">que nunca fecham.</span></span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
