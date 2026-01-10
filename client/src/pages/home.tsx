@@ -220,14 +220,12 @@ export default function Home() {
                 
                 {/* Icon 2 - Money chart */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4 relative">
-                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
-                      <rect x="4" y="28" width="8" height="20" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <rect x="16" y="20" width="8" height="28" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <rect x="28" y="12" width="8" height="36" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <circle cx="46" cy="12" r="8" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <text x="46" y="16" textAnchor="middle" fill="#D4F53A" fontSize="10" fontWeight="bold">$</text>
-                    </svg>
+                  <div className="mb-4">
+                    <img 
+                      src="/icon_orcamento.png" 
+                      alt="Orçamento" 
+                      className="w-14 h-14 object-contain"
+                    />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
                     <span className="font-semibold">Faço seu orçamento render mais,</span> cortando desperdícios e gerando resultados.
