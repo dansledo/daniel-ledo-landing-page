@@ -86,7 +86,7 @@ export default function Home() {
             </div>
             
             {/* Right Column - Card with bullet points */}
-            <div className="rounded-lg p-6 lg:p-8 lg:max-w-[420px] bg-[#dfeaeb]">
+            <div className="rounded-2xl p-6 lg:p-8 lg:max-w-[420px] bg-[#dfeaeb]">
               <ul className="space-y-3 text-[#051412] text-sm lg:text-base">
                 <li className="flex items-start gap-3">
                   <span className="font-bold mt-0.5 text-[#051412]">•</span>
