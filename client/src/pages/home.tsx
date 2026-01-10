@@ -164,7 +164,7 @@ export default function Home() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Acaba perdendo performance ao fazer alterações nas campanhas.</span>
+                    <span className="font-semibold">Acaba perdendo performance ao fazer alterações nas campanhas.</span>
                   </li>
                 </ul>
               </div>
