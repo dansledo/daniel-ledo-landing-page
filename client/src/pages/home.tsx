@@ -148,8 +148,8 @@ export default function Home() {
                 data-testid="img-laptop-mobile"
               />
               {/* Text overlay - Desktop positioning */}
-              <div className="hidden lg:flex absolute top-[8%] left-[4%] w-[52%] h-[58%] p-6 items-start">
-                <ul className="space-y-2 text-[#051412] text-sm">
+              <div className="hidden lg:flex absolute top-[6%] left-[3%] w-[56%] h-[62%] p-5 items-center">
+                <ul className="space-y-3 text-[#051412] text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
                     <span>Perde muito tempo tentando decifrar configurações complexas.</span>
