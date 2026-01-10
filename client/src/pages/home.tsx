@@ -264,7 +264,7 @@ export default function Home() {
                       className="w-12 h-12 object-contain"
                     />
                   </div>
-                  <p className="text-white text-sm leading-relaxed">
+                  <p className="text-white text-sm leading-relaxed font-semibold">
                     <span className="font-bold">Otimizo suas campanhas</span> para aumentar resultados sem perder performance.
                   </p>
                 </div>
