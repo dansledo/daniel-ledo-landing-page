@@ -74,7 +74,7 @@ export default function Home() {
                 <span className="italic">Já investiu muito</span><br />
                 <span className="italic">em campanhas</span><br />
                 <span className="text-[#4A7C4E] italic">que não deram</span><br />
-                <span className="text-[#4A7C4E] italic">resultados?</span>
+                <span className="italic text-[#051412]">resultados?</span>
               </h2>
               
               <p className="text-sm lg:text-base text-[#051412] leading-relaxed max-w-[280px]">
