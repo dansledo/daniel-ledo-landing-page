@@ -1,7 +1,5 @@
 import { useState } from "react";
 import { Check, X, ChevronRight, ArrowRight, Phone, Mail, Instagram, Quote } from "lucide-react";
-import danielHeroImg from "../../../attached_assets/DANIEL_1768044471365.png";
-import danielAboutImg from "../../../attached_assets/DANIEL_SESSÃO_06_1768044396550.png";
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -57,7 +55,7 @@ export default function Home() {
             {/* Hero Image - Diamond with photo */}
             <div className="relative flex justify-center lg:justify-end">
               <img 
-                src={danielHeroImg} 
+                src="/daniel_hero.png" 
                 alt="Daniel Ledo" 
                 className="w-[320px] h-[320px] lg:w-[400px] lg:h-[400px] object-contain"
                 data-testid="img-hero-daniel"
@@ -444,7 +442,7 @@ export default function Home() {
                 data-testid="img-daniel-about"
               >
                 <img 
-                  src={danielAboutImg} 
+                  src="/daniel_about.png" 
                   alt="Daniel Ledo" 
                   className="w-full h-full object-cover object-top"
                 />
