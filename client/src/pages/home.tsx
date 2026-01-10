@@ -208,7 +208,7 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             {/* Left Column - Text */}
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-white leading-[1.1] mb-3 italic">
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold leading-[1.1] mb-3 italic text-[#d4f53a]">
                 Por que não<br />
                 investir em gestão<br />
                 de tráfego inteligente
