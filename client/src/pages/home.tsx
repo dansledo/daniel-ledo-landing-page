@@ -74,10 +74,10 @@ export default function Home() {
           }}
         />
         
-        <div className="relative max-w-6xl mx-auto px-6 lg:px-8 xl:px-12 py-12 lg:py-16 xl:py-20">
-          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-start gap-6 lg:gap-16 xl:gap-24">
+        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 xl:px-12 py-12 lg:py-16 xl:py-20">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8">
             {/* Text Content */}
-            <div className="z-10 text-left flex-shrink-0">
+            <div className="z-10 text-left flex-shrink-0 lg:pl-0">
               <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.12] mb-5 lg:mb-6 italic">
                 Venda mais todos<br />
                 os dias com anúncios<br />
@@ -103,11 +103,11 @@ export default function Home() {
             </div>
             
             {/* Hero Image - Diamond with photo */}
-            <div className="relative flex justify-center lg:justify-end items-center">
+            <div className="relative flex justify-center lg:justify-end items-center lg:mr-0 xl:-mr-8">
               <img 
                 src="/daniel_hero.png" 
                 alt="Daniel Ledo" 
-                className="w-[300px] h-[300px] lg:w-[420px] lg:h-[420px] xl:w-[480px] xl:h-[480px] object-contain"
+                className="w-[300px] h-[300px] lg:w-[420px] lg:h-[420px] xl:w-[500px] xl:h-[500px] object-contain"
                 data-testid="img-hero-daniel"
               />
             </div>
