@@ -194,7 +194,7 @@ export default function Home() {
         </div>
       </section>
       {/* Why Not Invest Section - Dark Background with Neon Icons */}
-      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#051412] relative overflow-hidden">
+      <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#0D1810] relative overflow-hidden">
         {/* Subtle grid pattern overlay */}
         <div 
           className="absolute inset-0 opacity-20"
@@ -296,9 +296,9 @@ export default function Home() {
         </div>
       </section>
       {/* Section Divider - Curve with circle */}
-      <div className="relative -mt-px">
+      <div className="relative">
         {/* Top half - dark background */}
-        <div className="h-[40px] lg:h-[50px] bg-[#051412]"></div>
+        <div className="h-[40px] lg:h-[50px] bg-[#0D1810]"></div>
         {/* Bottom half - light background */}
         <div className="h-[40px] lg:h-[50px] bg-[#dfeaeb]"></div>
         {/* Image centered on the line */}
@@ -306,7 +306,7 @@ export default function Home() {
           <img 
             src="/divider_curve.png" 
             alt="Divider" 
-            className="h-[80px] lg:h-[100px] w-full object-cover"
+            className="h-[80px] lg:h-[100px] object-contain"
           />
         </div>
       </div>
