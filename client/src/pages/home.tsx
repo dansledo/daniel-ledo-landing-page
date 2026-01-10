@@ -491,6 +491,18 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Social Media Icons Section */}
+      <section className="py-8 lg:py-12 px-6 lg:px-16 xl:px-20 bg-[#051412]">
+        <div className="flex justify-center">
+          <img 
+            src="/redes_sociais.png" 
+            alt="Google Ads, Meta, Facebook, Instagram" 
+            className="w-[200px] lg:w-[280px] object-contain"
+          />
+        </div>
+      </section>
+
       {/* Form Section - Dark Green */}
       <section className="py-20 px-6 lg:px-16 xl:px-20 bg-[#051412]">
         <div className="max-w-3xl mx-auto text-center">
