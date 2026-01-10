@@ -79,7 +79,7 @@ export default function Home() {
               
               <p className="text-sm lg:text-base text-[#051412] leading-relaxed max-w-[280px]">
                 Se você já investiu em campanhas online e não viu retorno, sabe como isso é frustrante. Muitos negócios{" "}
-                <span className="underline decoration-[#1A2B1F] underline-offset-2">enfrentam os mesmos desafios...</span>
+                <span className="underline decoration-[#051412] underline-offset-2">enfrentam os mesmos desafios...</span>
               </p>
             </div>
             
@@ -122,12 +122,12 @@ export default function Home() {
               
               <p className="text-base lg:text-lg text-[#051412] leading-relaxed mb-4">
                 Muitos negócios já descobriram que apenas{" "}
-                <span className="underline decoration-[#1A2B1F] underline-offset-2">investir em anúncios não é suficiente.</span>
+                <span className="underline decoration-[#051412] underline-offset-2">investir em anúncios não é suficiente.</span>
               </p>
               
               <p className="text-base lg:text-lg text-[#051412] leading-relaxed">
                 Sem experiência e estratégia, tentar gerenciar suas próprias campanhas pode acabar custando tempo, dinheiro e{" "}
-                <span className="underline decoration-[#1A2B1F] underline-offset-2">oportunidades de vendas.</span>
+                <span className="underline decoration-[#051412] underline-offset-2">oportunidades de vendas.</span>
               </p>
             </div>
             
@@ -330,7 +330,7 @@ export default function Home() {
           
           <div className="grid md:grid-cols-2 gap-8">
             {/* Testimonial 1 */}
-            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#1A2B1F]/5">
+            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#051412]/5">
               <div className="flex items-center gap-4 mb-6">
                 <div 
                   className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
@@ -355,7 +355,7 @@ export default function Home() {
             </div>
             
             {/* Testimonial 2 */}
-            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#1A2B1F]/5">
+            <div className="bg-white rounded-2xl p-8 shadow-lg border border-[#051412]/5">
               <div className="flex items-center gap-4 mb-6">
                 <div 
                   className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
@@ -429,7 +429,7 @@ export default function Home() {
               
               <button 
                 data-testid="button-contact-about"
-                className="mt-6 w-full max-w-[380px] bg-[#D4F53A] border-2 border-[#1A2B1F] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
+                className="mt-6 w-full max-w-[380px] bg-[#D4F53A] border-2 border-[#051412] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
               >
                 ENTRAR EM CONTATO
               </button>
