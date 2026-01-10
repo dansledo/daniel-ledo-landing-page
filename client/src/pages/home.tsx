@@ -319,7 +319,7 @@ export default function Home() {
             <p className="text-lg lg:text-xl text-[#051412] mb-1 italic">
               Como eu sempre digo:
             </p>
-            <p className="text-xl lg:text-2xl text-[#051412] italic mb-6">
+            <p className="text-xl lg:text-2xl text-[#051412] italic underline decoration-[#051412] underline-offset-4 mb-6">
               "Quem anuncia não fica sem cliente"
             </p>
             <h2 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-tight">
