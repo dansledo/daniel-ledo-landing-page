@@ -76,11 +76,9 @@ export default function Home() {
                   className="absolute inset-0 flex items-end justify-center"
                   data-testid="img-hero-daniel"
                 >
-                  <img 
-                    src="/attached_assets/DANIEL_SESSÃO_06_1768044166243.png" 
-                    alt="Daniel Ledo"
-                    className="h-full w-auto object-contain object-bottom"
-                  />
+                  <span className="text-[#1A2B1F]/30 text-center text-sm mb-8">
+                    [Foto Daniel]
+                  </span>
                 </div>
               </div>
             </div>
