@@ -31,14 +31,14 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Text Content */}
             <div className="z-10">
-              <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#1A2B1F] leading-[1.15] mb-6 italic">
+              <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.15] mb-6 italic">
                 Venda mais todos<br />
                 os dias com anúncios<br />
                 online que realmente<br />
                 funcionam
               </h1>
               
-              <p className="text-base lg:text-lg text-[#1A2B1F] mb-8 max-w-sm italic">
+              <p className="text-base lg:text-lg text-[#051412] mb-8 max-w-sm italic">
                 Transforme seu investimento<br />
                 em anúncios em faturamento<br />
                 real, <span className="font-bold not-italic">sem desperdício de dinheiro.</span>
@@ -46,7 +46,7 @@ export default function Home() {
               
               <button 
                 data-testid="button-hero-cta"
-                className="inline-flex items-center bg-[#D4F53A] text-[#1A2B1F] px-8 py-4 font-bold text-sm tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
+                className="inline-flex items-center bg-[#D4F53A] text-[#051412] px-8 py-4 font-bold text-sm tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
               >
                 ENTRAR EM CONTATO
               </button>
@@ -70,14 +70,14 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
             {/* Left Column - Main Text */}
             <div className="flex-shrink-0">
-              <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#1A2B1F] leading-[1.15] mb-4">
+              <h2 className="text-3xl lg:text-4xl xl:text-[40px] font-extrabold text-[#051412] leading-[1.15] mb-4">
                 <span className="italic">Já investiu muito</span><br />
                 <span className="italic">em campanhas</span><br />
                 <span className="text-[#4A7C4E] italic">que não deram</span><br />
                 <span className="text-[#4A7C4E] italic">resultados?</span>
               </h2>
               
-              <p className="text-sm lg:text-base text-[#1A2B1F] leading-relaxed max-w-[280px]">
+              <p className="text-sm lg:text-base text-[#051412] leading-relaxed max-w-[280px]">
                 Se você já investiu em campanhas online e não viu retorno, sabe como isso é frustrante. Muitos negócios{" "}
                 <span className="underline decoration-[#1A2B1F] underline-offset-2">enfrentam os mesmos desafios...</span>
               </p>
@@ -85,7 +85,7 @@ export default function Home() {
             
             {/* Right Column - Card with bullet points */}
             <div className="rounded-lg p-5 lg:p-6 lg:max-w-[400px] bg-[#dfeaeb]">
-              <ul className="space-y-2 text-[#1A2B1F] text-sm">
+              <ul className="space-y-2 text-[#051412] text-sm">
                 <li className="flex items-start gap-2">
                   <span className="font-bold mt-0.5">•</span>
                   <span>Chegada de pessoas curiosas <span className="font-semibold">que nunca fecham.</span></span>
@@ -113,19 +113,19 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Left Column - Text */}
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#1A2B1F] leading-tight mb-6">
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-tight mb-6">
                 Gerenciar as<br />
                 campanhas sozinho<br />
                 <span className="text-[#4A7C4E]">têm sido confuso</span><br />
                 <span className="text-[#4A7C4E]">e desgastante?</span>
               </h2>
               
-              <p className="text-base lg:text-lg text-[#1A2B1F] leading-relaxed mb-4">
+              <p className="text-base lg:text-lg text-[#051412] leading-relaxed mb-4">
                 Muitos negócios já descobriram que apenas{" "}
                 <span className="underline decoration-[#1A2B1F] underline-offset-2">investir em anúncios não é suficiente.</span>
               </p>
               
-              <p className="text-base lg:text-lg text-[#1A2B1F] leading-relaxed">
+              <p className="text-base lg:text-lg text-[#051412] leading-relaxed">
                 Sem experiência e estratégia, tentar gerenciar suas próprias campanhas pode acabar custando tempo, dinheiro e{" "}
                 <span className="underline decoration-[#1A2B1F] underline-offset-2">oportunidades de vendas.</span>
               </p>
@@ -149,7 +149,7 @@ export default function Home() {
               />
               {/* Text overlay - Desktop positioning */}
               <div className="hidden lg:flex absolute top-[8%] left-[4%] w-[52%] h-[58%] p-6 items-start">
-                <ul className="space-y-2 text-[#1A2B1F] text-sm">
+                <ul className="space-y-2 text-[#051412] text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
                     <span>Perde muito tempo tentando decifrar configurações complexas.</span>
@@ -170,7 +170,7 @@ export default function Home() {
               </div>
               {/* Text overlay - Mobile positioning */}
               <div className="lg:hidden absolute top-[4%] left-[6%] w-[88%] h-[42%] p-4 flex items-start">
-                <ul className="space-y-2 text-[#1A2B1F] text-xs">
+                <ul className="space-y-2 text-[#051412] text-xs">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
                     <span>Perde muito tempo tentando decifrar configurações complexas.</span>
@@ -316,13 +316,13 @@ export default function Home() {
       <section className="pt-12 pb-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
           <div className="text-left mb-12">
-            <p className="text-lg lg:text-xl text-[#1A2B1F] mb-1 italic">
+            <p className="text-lg lg:text-xl text-[#051412] mb-1 italic">
               Como eu sempre digo:
             </p>
-            <p className="text-xl lg:text-2xl text-[#1A2B1F] italic mb-6">
+            <p className="text-xl lg:text-2xl text-[#051412] italic mb-6">
               "Quem anuncia não fica sem cliente"
             </p>
-            <h2 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#1A2B1F] leading-tight">
+            <h2 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-tight">
               Veja a opinião de quem<br />
               já provou isso na prática
             </h2>
@@ -336,14 +336,14 @@ export default function Home() {
                   className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
                   data-testid="img-testimonial-1"
                 >
-                  <span className="text-[#1A2B1F]/40 text-xs">Foto</span>
+                  <span className="text-[#051412]/40 text-xs">Foto</span>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#1A2B1F]">Daniel Penisi - Agência ZH8</h4>
+                  <h4 className="font-bold text-[#051412]">Daniel Penisi - Agência ZH8</h4>
                 </div>
               </div>
               
-              <p className="text-[#1A2B1F]/80 leading-relaxed text-sm">
+              <p className="text-[#051412]/80 leading-relaxed text-sm">
                 A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
               </p>
               
@@ -361,14 +361,14 @@ export default function Home() {
                   className="w-16 h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center"
                   data-testid="img-testimonial-2"
                 >
-                  <span className="text-[#1A2B1F]/40 text-xs">Foto</span>
+                  <span className="text-[#051412]/40 text-xs">Foto</span>
                 </div>
                 <div>
-                  <h4 className="font-bold text-[#1A2B1F]">Jorge Santos - Jorge Design</h4>
+                  <h4 className="font-bold text-[#051412]">Jorge Santos - Jorge Design</h4>
                 </div>
               </div>
               
-              <p className="text-[#1A2B1F]/80 leading-relaxed text-sm">
+              <p className="text-[#051412]/80 leading-relaxed text-sm">
                 Jorge assina identidades visuais para eventos presenciais, do conceito ao key visual, sinalização e materiais, tudo alinhado para sua marca se destacar no dia e permanecer na memória.
               </p>
               
@@ -386,17 +386,17 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           {/* Title */}
           <div className="mb-8 lg:mb-12">
-            <p className="text-2xl lg:text-3xl text-[#1A2B1F] italic mb-2">
+            <p className="text-2xl lg:text-3xl text-[#051412] italic mb-2">
               Quem é
             </p>
-            <h2 className="text-5xl lg:text-6xl xl:text-7xl font-extrabold text-[#1A2B1F] tracking-tight">
+            <h2 className="text-5xl lg:text-6xl xl:text-7xl font-extrabold text-[#051412] tracking-tight">
               Daniel Ledo?
             </h2>
           </div>
           
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
             {/* Left - Text Content */}
-            <div className="space-y-6 text-[#1A2B1F]">
+            <div className="space-y-6 text-[#051412]">
               <p className="text-base lg:text-lg leading-relaxed">
                 <span className="font-semibold">Prazer, eu sou o Daniel Ledo. Tenho 27 anos, sou de São Paulo e trabalho como gestor de tráfego especializado em Google Ads e Meta Ads.</span> Ao longo da minha trajetória já investi mais de 10 milhões de reais em tráfego pago.
               </p>
@@ -429,7 +429,7 @@ export default function Home() {
               
               <button 
                 data-testid="button-contact-about"
-                className="mt-6 w-full max-w-[380px] bg-[#D4F53A] border-2 border-[#1A2B1F] text-[#1A2B1F] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
+                className="mt-6 w-full max-w-[380px] bg-[#D4F53A] border-2 border-[#1A2B1F] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
               >
                 ENTRAR EM CONTATO
               </button>
@@ -443,7 +443,7 @@ export default function Home() {
           {/* Top row - Title and description */}
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 mb-8">
             <div>
-              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#1A2B1F] leading-tight">
+              <h2 className="text-3xl lg:text-4xl xl:text-[42px] font-extrabold text-[#051412] leading-tight">
                 Pronto para vender<br />
                 mais todos os dias<br />
                 com anúncios online?
@@ -451,7 +451,7 @@ export default function Home() {
             </div>
             
             <div className="flex items-center">
-              <p className="text-base lg:text-lg text-[#1A2B1F]/80 italic leading-relaxed">
+              <p className="text-base lg:text-lg text-[#051412]/80 italic leading-relaxed">
                 A partir de agora você pode ter campanhas otimizadas, leads qualificados, mais vendas e tranquilidade, cada real investido direcionado para onde traz retorno, sem desperdício.
               </p>
             </div>
@@ -563,7 +563,7 @@ export default function Home() {
             <button
               type="submit"
               data-testid="button-submit-form"
-              className="w-full bg-[#D4F53A] text-[#1A2B1F] py-5 rounded-xl font-bold text-lg hover:bg-[#C4E52A] transition-all duration-300 mt-8"
+              className="w-full bg-[#D4F53A] text-[#051412] py-5 rounded-xl font-bold text-lg hover:bg-[#C4E52A] transition-all duration-300 mt-8"
             >
               QUERO MINHA CONSULTORIA GRATUITA
             </button>
