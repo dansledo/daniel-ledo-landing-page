@@ -397,7 +397,7 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
             {/* Left - Text Content */}
             <div className="space-y-6 text-[#051412]">
-              <p className="text-base lg:text-lg leading-relaxed">
+              <p className="text-base lg:text-lg leading-relaxed font-semibold">
                 <span className="font-semibold">Prazer, eu sou o Daniel Ledo. Tenho 27 anos, sou de São Paulo e trabalho como gestor de tráfego especializado em Google Ads e Meta Ads.</span> Ao longo da minha trajetória já investi mais de 10 milhões de reais em tráfego pago.
               </p>
               
