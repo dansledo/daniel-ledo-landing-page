@@ -65,7 +65,7 @@ export default function Home() {
         </div>
       </section>
       {/* Problems Section - Green Background */}
-      <section className="py-8 lg:py-10 px-6 lg:px-16 xl:px-20 bg-[#d3f76d]">
+      <section className="py-12 lg:py-16 px-6 lg:px-16 xl:px-20 bg-[#d3f76d]">
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
             {/* Left Column - Main Text */}
