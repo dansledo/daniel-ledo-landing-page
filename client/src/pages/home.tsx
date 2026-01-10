@@ -328,7 +328,7 @@ export default function Home() {
         </div>
       </div>
       {/* Testimonials Section */}
-      <section className="pt-12 pb-20 px-6 lg:px-16 xl:px-20 bg-[#E6EAEB]">
+      <section className="pt-12 pb-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
           <div className="text-left mb-12">
             <p className="text-lg lg:text-xl text-[#1A2B1F] mb-1 italic">
