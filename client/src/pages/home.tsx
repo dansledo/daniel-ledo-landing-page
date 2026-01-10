@@ -473,7 +473,7 @@ export default function Home() {
           </div>
           
           {/* Bottom row - Dark CTA card */}
-          <div className="bg-[#1A2B1F] rounded-2xl lg:rounded-3xl p-8 lg:p-12">
+          <div className="rounded-2xl lg:rounded-3xl p-8 lg:p-12 bg-[#051412]">
             <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
               <div>
                 <h3 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#D4F53A] leading-tight">
