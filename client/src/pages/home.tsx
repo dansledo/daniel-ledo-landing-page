@@ -202,16 +202,14 @@ export default function Home() {
             {/* Right Column - Icons Grid */}
             <div>
               <div className="grid grid-cols-2 gap-8">
-                {/* Icon 1 - Chart with checkmark */}
+                {/* Icon 1 - Handshake */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4 relative">
-                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
-                      <rect x="4" y="20" width="8" height="28" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <rect x="16" y="12" width="8" height="36" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <rect x="28" y="4" width="8" height="44" rx="2" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <circle cx="46" cy="10" r="8" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <path d="M42 10L45 13L50 8" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
+                  <div className="mb-4">
+                    <img 
+                      src="/icon_campanhas.png" 
+                      alt="Campanhas de alta performance" 
+                      className="w-14 h-14 object-contain"
+                    />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
                     <span className="font-semibold">Crio campanhas de alta performance</span> que atraem leads prontos para comprar.
