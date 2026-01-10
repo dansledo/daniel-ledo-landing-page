@@ -116,7 +116,7 @@ export default function Home() {
       </section>
       {/* Problems Section - Green Background */}
       <section className="py-10 lg:py-14 px-6 lg:px-16 xl:px-20 bg-[#d3f76d]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-6xl mx-auto lg:pl-12 xl:pl-24">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             {/* Left Column - Main Text */}
             <div className="flex-shrink-0">
@@ -159,7 +159,7 @@ export default function Home() {
       </section>
       {/* Managing Campaigns Section */}
       <section className="py-14 lg:py-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-6xl mx-auto lg:pl-12 xl:pl-24">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
             {/* Left Column - Text */}
             <div>
@@ -256,7 +256,7 @@ export default function Home() {
           }}
         />
         
-        <div className="max-w-6xl mx-auto relative z-10">
+        <div className="max-w-6xl mx-auto relative z-10 lg:pl-12 xl:pl-24">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             {/* Left Column - Text */}
             <div>
@@ -367,7 +367,7 @@ export default function Home() {
       </div>
       {/* Testimonials Section */}
       <section className="pt-10 lg:pt-14 pb-16 lg:pb-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-6xl mx-auto lg:pl-12 xl:pl-24">
           <div className="text-left mb-10 lg:mb-12">
             <p className="text-base lg:text-lg text-[#051412] mb-0 italic">
               Como eu sempre digo:
@@ -424,7 +424,7 @@ export default function Home() {
       </section>
       {/* About Daniel Section */}
       <section className="py-12 lg:py-16 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-6xl mx-auto lg:pl-12 xl:pl-24">
           {/* Title */}
           <div className="mb-10 lg:mb-14">
             <p className="text-xl lg:text-2xl text-[#051412] italic mb-1">
@@ -481,7 +481,7 @@ export default function Home() {
       </section>
       {/* CTA Section */}
       <section className="py-12 lg:py-16 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-6xl mx-auto lg:pl-12 xl:pl-24">
           {/* Top row - Title and description */}
           <div className="grid lg:grid-cols-2 gap-6 lg:gap-12 mb-6 lg:mb-8">
             <div>
