@@ -451,7 +451,7 @@ export default function Home() {
             </div>
             
             <div className="flex items-center">
-              <p className="text-base lg:text-lg text-[#051412]/80 italic leading-relaxed">
+              <p className="text-base lg:text-lg text-[#051412]/80 italic leading-relaxed font-semibold">
                 A partir de agora você pode ter campanhas otimizadas, leads qualificados, mais vendas e tranquilidade, cada real investido direcionado para onde traz retorno, sem desperdício.
               </p>
             </div>
