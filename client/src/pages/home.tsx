@@ -234,15 +234,14 @@ export default function Home() {
                   </p>
                 </div>
                 
-                {/* Icon 3 - Handshake with dollar */}
+                {/* Icon 3 - Optimize campaigns */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4 relative">
-                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
-                      <path d="M8 28C8 28 16 20 24 24C32 28 40 20 48 28" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" fill="none"/>
-                      <path d="M12 32L20 36L28 32L36 36L44 32" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
-                      <circle cx="28" cy="16" r="8" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <text x="28" y="20" textAnchor="middle" fill="#D4F53A" fontSize="10" fontWeight="bold">$</text>
-                    </svg>
+                  <div className="mb-4">
+                    <img 
+                      src="/icon_otimizo.png" 
+                      alt="Otimizo campanhas" 
+                      className="w-14 h-14 object-contain"
+                    />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
                     <span className="font-semibold">Otimizo suas campanhas</span> para aumentar resultados sem perder performance.
