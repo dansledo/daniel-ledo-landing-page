@@ -278,7 +278,7 @@ export default function Home() {
                       className="w-12 h-12 object-contain"
                     />
                   </div>
-                  <p className="text-white text-sm leading-relaxed">
+                  <p className="text-white text-sm leading-relaxed font-semibold">
                     <span className="font-bold">Gerencio tudo para que você foque no que importa:</span> seu negócio.
                   </p>
                 </div>
