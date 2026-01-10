@@ -618,7 +618,15 @@ export default function Home() {
       <footer className="py-6 px-6 bg-[#051412] border-t border-[#D4F53A]/20">
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-white/60 text-sm">
-            Todos os direitos reservados - Instagram @dansledo
+            Todos os direitos reservados - Instagram{" "}
+            <a 
+              href="https://instagram.com/dansledo" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-[#D4F53A] hover:underline"
+            >
+              @dansledo
+            </a>
           </p>
         </div>
       </footer>
