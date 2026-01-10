@@ -219,7 +219,7 @@ export default function Home() {
                 sem desperdiçar dinheiro?
               </p>
               
-              <p className="text-sm lg:text-base text-white/60 leading-relaxed max-w-[380px]">
+              <p className="text-sm lg:text-base leading-relaxed max-w-[380px] text-[#ffffff]">
                 Você não precisa mais desperdiçar dinheiro e tempo tentando adivinhar como gerenciar seus anúncios. Eu cuido de cada detalhe das suas campanhas, aplicando visão estratégica e otimizações contínuas para transformar seu investimento em leads qualificados e faturamento real.
               </p>
             </div>
