@@ -246,15 +246,14 @@ export default function Home() {
                   </p>
                 </div>
                 
-                {/* Icon 4 - Eye with smile */}
+                {/* Icon 4 - Vision/Eye */}
                 <div className="flex flex-col items-start">
-                  <div className="mb-4 relative">
-                    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" className="drop-shadow-[0_0_15px_rgba(212,245,58,0.5)]">
-                      <ellipse cx="28" cy="28" rx="24" ry="16" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <circle cx="28" cy="28" r="10" stroke="#D4F53A" strokeWidth="2" fill="none"/>
-                      <circle cx="28" cy="28" r="4" fill="#D4F53A"/>
-                      <path d="M20 36C22 40 26 42 28 42C30 42 34 40 36 36" stroke="#D4F53A" strokeWidth="2" strokeLinecap="round" fill="none"/>
-                    </svg>
+                  <div className="mb-4">
+                    <img 
+                      src="/icon_gerencio.png" 
+                      alt="Gerencio tudo" 
+                      className="w-14 h-14 object-contain"
+                    />
                   </div>
                   <p className="text-white text-sm leading-relaxed">
                     <span className="font-semibold">Gerencio tudo para que você foque no que importa:</span> seu negócio.
