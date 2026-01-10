@@ -302,7 +302,7 @@ export default function Home() {
         {/* Bottom half - light background */}
         <div className="h-[40px] lg:h-[50px] bg-[#dfeaeb]"></div>
         {/* Image centered on the line */}
-        <div className="absolute inset-0 flex items-center justify-center lg:justify-end lg:pr-16 xl:pr-20 -translate-y-[1px]">
+        <div className="absolute inset-0 flex items-center justify-center">
           <img 
             src="/divider_curve.png" 
             alt="Divider" 
