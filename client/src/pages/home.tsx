@@ -41,7 +41,7 @@ export default function Home() {
               <p className="text-base lg:text-lg text-[#051412] mb-8 max-w-sm italic">
                 Transforme seu investimento<br />
                 em anúncios em faturamento<br />
-                real, <span className="font-bold not-italic">sem desperdício de dinheiro.</span>
+                <span className="font-bold not-italic underline decoration-[#051412] underline-offset-2">real, sem desperdício de dinheiro.</span>
               </p>
               
               <button 
