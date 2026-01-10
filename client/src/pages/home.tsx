@@ -383,7 +383,7 @@ export default function Home() {
           
           <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
             {/* Testimonial 1 */}
-            <div className="flex flex-col items-center text-center">
+            <div>
               {/* Video Placeholder - 9:16 aspect ratio */}
               <div 
                 className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
@@ -402,7 +402,7 @@ export default function Home() {
             </div>
             
             {/* Testimonial 2 */}
-            <div className="flex flex-col items-center text-center">
+            <div>
               {/* Video Placeholder - 9:16 aspect ratio */}
               <div 
                 className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
