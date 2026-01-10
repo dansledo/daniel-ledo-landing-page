@@ -332,7 +332,14 @@ export default function Home() {
           
           <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
             {/* Testimonial 1 */}
-            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5">
+            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5 relative">
+              <div 
+                className="absolute top-4 right-4 lg:top-6 lg:right-6"
+                style={{ filter: 'drop-shadow(0 0 8px rgba(212, 245, 58, 0.6))' }}
+              >
+                <Quote className="w-8 h-8 lg:w-10 lg:h-10 text-[#D4F53A] fill-[#D4F53A]/20" />
+              </div>
+              
               <div className="flex items-center gap-4 mb-5">
                 <div 
                   className="w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center flex-shrink-0"
@@ -357,7 +364,14 @@ export default function Home() {
             </div>
             
             {/* Testimonial 2 */}
-            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5">
+            <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg border border-[#051412]/5 relative">
+              <div 
+                className="absolute top-4 right-4 lg:top-6 lg:right-6"
+                style={{ filter: 'drop-shadow(0 0 8px rgba(212, 245, 58, 0.6))' }}
+              >
+                <Quote className="w-8 h-8 lg:w-10 lg:h-10 text-[#D4F53A] fill-[#D4F53A]/20" />
+              </div>
+              
               <div className="flex items-center gap-4 mb-5">
                 <div 
                   className="w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#D4F53A]/30 flex items-center justify-center flex-shrink-0"
