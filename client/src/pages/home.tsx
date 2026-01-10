@@ -92,12 +92,13 @@ export default function Home() {
               </p>
               
               <div className="text-left">
-                <button 
+                <a 
+                  href="#formulario"
                   data-testid="button-hero-cta"
-                  className="bg-[#D4F53A] text-[#051412] px-8 py-4 font-bold text-sm tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
+                  className="inline-block bg-[#D4F53A] text-[#051412] px-8 py-4 font-bold text-sm tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
                 >
                   ENTRAR EM CONTATO
-                </button>
+                </a>
               </div>
             </div>
             
@@ -336,12 +337,13 @@ export default function Home() {
               </div>
               
               {/* CTA Button */}
-              <button 
+              <a 
+                href="#formulario"
                 data-testid="button-contact-dark"
-                className="mt-10 px-12 py-4 border-2 border-[#D4F53A] text-[#D4F53A] font-bold text-base tracking-wide hover:bg-[#D4F53A] hover:text-[#051412] transition-all duration-300 shadow-[0_0_25px_rgba(212,245,58,0.4)] hover:shadow-[0_0_35px_rgba(212,245,58,0.6)]"
+                className="inline-block mt-10 px-12 py-4 border-2 border-[#D4F53A] text-[#D4F53A] font-bold text-base tracking-wide hover:bg-[#D4F53A] hover:text-[#051412] transition-all duration-300 shadow-[0_0_25px_rgba(212,245,58,0.4)] hover:shadow-[0_0_35px_rgba(212,245,58,0.6)]"
               >
                 ENTRAR EM CONTATO
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -466,12 +468,13 @@ export default function Home() {
                 />
               </div>
               
-              <button 
+              <a 
+                href="#formulario"
                 data-testid="button-contact-about"
-                className="mt-5 w-full max-w-[360px] bg-[#D4F53A] border-2 border-[#051412] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300"
+                className="block mt-5 w-full max-w-[360px] bg-[#D4F53A] border-2 border-[#051412] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300 text-center"
               >
                 ENTRAR EM CONTATO
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -531,7 +534,7 @@ export default function Home() {
         </div>
       </div>
       {/* Form Section - Dark Green */}
-      <section className="py-16 lg:py-24 px-6 lg:px-16 xl:px-20 bg-[#051412]">
+      <section id="formulario" className="py-16 lg:py-24 px-6 lg:px-16 xl:px-20 bg-[#051412]">
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-2xl lg:text-3xl xl:text-4xl font-extrabold text-[#D4F53A] leading-tight mb-4">
             Preencha o formulário e ganhe<br />
