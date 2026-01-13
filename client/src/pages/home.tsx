@@ -9,6 +9,8 @@ export default function Home() {
     business: "",
     traffic: ""
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitMessage, setSubmitMessage] = useState("");
 
   const formatPhone = (value: string) => {
     const numbers = value.replace(/\D/g, "");
@@ -49,17 +51,49 @@ export default function Home() {
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name || !formData.email || !formData.phone || !formData.business || !formData.traffic) {
-      alert("Por favor, preencha todos os campos.");
+      setSubmitMessage("Por favor, preencha todos os campos.");
       return;
     }
     if (!isEmailValid(formData.email)) {
-      alert("Por favor, insira um email válido.");
+      setSubmitMessage("Por favor, insira um email válido.");
       return;
     }
-    console.log("Form submitted:", formData);
+
+    setIsSubmitting(true);
+    setSubmitMessage("");
+
+    try {
+      const response = await fetch("/api/send-email", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        setSubmitMessage("Formulário enviado com sucesso! Entraremos em contato em breve.");
+        // Reset form
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          business: "",
+          traffic: ""
+        });
+      } else {
+        setSubmitMessage(data.message || "Erro ao enviar formulário. Tente novamente.");
+      }
+    } catch (error) {
+      setSubmitMessage("Erro ao enviar formulário. Verifique sua conexão e tente novamente.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -340,7 +374,7 @@ export default function Home() {
               <a 
                 href="#formulario"
                 data-testid="button-contact-dark"
-                className="inline-block mt-10 px-12 py-4 border-2 border-[#D4F53A] text-[#D4F53A] font-bold text-base tracking-wide hover:bg-[#D4F53A] hover:text-[#051412] transition-all duration-300 shadow-[0_0_25px_rgba(212,245,58,0.4)] hover:shadow-[0_0_35px_rgba(212,245,58,0.6)]"
+                className="block w-full lg:inline-block lg:w-auto mt-10 px-6 lg:px-12 py-3 lg:py-4 border-2 border-[#D4F53A] text-[#D4F53A] font-bold text-sm lg:text-base tracking-wide hover:bg-[#D4F53A] hover:text-[#051412] transition-all duration-300 shadow-[0_0_25px_rgba(212,245,58,0.4)] hover:shadow-[0_0_35px_rgba(212,245,58,0.6)] text-center"
               >
                 ENTRAR EM CONTATO
               </a>
@@ -381,22 +415,31 @@ export default function Home() {
             </h2>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+          <div className="grid md:grid-cols-2 gap-12 md:gap-8 lg:gap-12">
             {/* Testimonial 1 */}
             <div>
               {/* Video Placeholder - 9:16 aspect ratio */}
               <div 
-                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
+                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6 overflow-hidden"
                 data-testid="video-testimonial-1"
               >
-                {/* Vimeo video will be embedded here */}
+                <iframe 
+                  src="https://player.vimeo.com/video/1153191230?badge=0&autopause=0&player_id=0&app_id=58479&title=0&byline=0&portrait=0" 
+                  width="100%" 
+                  height="100%" 
+                  frameBorder="0" 
+                  allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+                  referrerPolicy="strict-origin-when-cross-origin" 
+                  title="Depoimento Daniel Penisi"
+                  className="w-full h-full"
+                />
               </div>
               
-              <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
+              <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-6 md:mb-3">
                 Daniel Penisi - Agência ZH8
               </h4>
               
-              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
+              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px] mb-8 md:mb-0">
                 A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
               </p>
             </div>
@@ -405,10 +448,19 @@ export default function Home() {
             <div>
               {/* Video Placeholder - 9:16 aspect ratio */}
               <div 
-                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6"
+                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6 overflow-hidden"
                 data-testid="video-testimonial-2"
               >
-                {/* Vimeo video will be embedded here */}
+                <iframe 
+                  src="https://player.vimeo.com/video/1153191213?badge=0&autopause=0&player_id=0&app_id=58479&title=0&byline=0&portrait=0" 
+                  width="100%" 
+                  height="100%" 
+                  frameBorder="0" 
+                  allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+                  referrerPolicy="strict-origin-when-cross-origin" 
+                  title="Depoimento Jorge Santos"
+                  className="w-full h-full"
+                />
               </div>
               
               <h4 className="font-bold text-[#051412] text-base lg:text-lg mb-3">
@@ -607,12 +659,25 @@ export default function Home() {
               className="w-full px-5 py-4 bg-transparent border border-[#D4F53A]/40 text-white placeholder-white/50 focus:outline-none focus:border-[#D4F53A] transition-colors text-sm"
             />
             
+            {submitMessage && (
+              <div
+                className={`w-full px-5 py-4 rounded text-sm ${
+                  submitMessage.includes("sucesso")
+                    ? "bg-green-500/20 border border-green-500/50 text-green-400"
+                    : "bg-red-500/20 border border-red-500/50 text-red-400"
+                }`}
+              >
+                {submitMessage}
+              </div>
+            )}
+
             <button
               type="submit"
               data-testid="button-submit-form"
-              className="w-full bg-[#D4F53A] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300 mt-4"
+              disabled={isSubmitting}
+              className="w-full bg-[#D4F53A] text-[#051412] py-4 font-bold text-base tracking-wide hover:bg-[#C4E52A] transition-all duration-300 mt-4 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
             >
-              QUERO MINHA CONSULTORIA GRATUITA
+              {isSubmitting ? "ENVIANDO..." : "QUERO MINHA CONSULTORIA GRATUITA"}
             </button>
           </form>
         </div>
@@ -621,7 +686,9 @@ export default function Home() {
       <footer className="py-6 px-6 bg-[#051412] border-t border-[#D4F53A]/20">
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-white/60 text-sm">
-            Todos os direitos reservados - Instagram{" "}
+            Todos os direitos reservados
+            <br className="lg:hidden" />
+            <span className="lg:inline"> - </span>Instagram{" "}
             <a 
               href="https://instagram.com/dansledo" 
               target="_blank" 
