@@ -3,10 +3,15 @@ services:
     name: pixel-perfect
     env: node
     plan: starter
+    region: oregon
     buildCommand: npm ci && npm run build
     startCommand: npm start
+    healthCheckPath: /
     envVars:
       - key: NODE_ENV
         value: production
       - key: PORT
-        value: 10000
+        fromService:
+          type: web
+          name: pixel-perfect
+          property: port
