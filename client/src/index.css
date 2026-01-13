@@ -1,4 +1,10 @@
 @import "tailwindcss";
+
+/* Especifica explicitamente os caminhos de conteúdo para evitar escanear node_modules */
+/* Caminhos relativos ao root do Vite (client/) - o @source resolve a partir do root do Vite */
+@source "src/**/*.{ts,tsx,js,jsx}";
+@source "index.html";
+
 @import "tw-animate-css";
 
 @font-face {
