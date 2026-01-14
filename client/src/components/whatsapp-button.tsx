@@ -1,5 +1,5 @@
 export function WhatsAppButton() {
-  const phoneNumber = "5511946262091"; // +55 11 94626-2091 sem formatação
+  const phoneNumber = "5511981794423"; // +55 11 98179-4423 sem formatação
   const whatsappUrl = `https://wa.me/${phoneNumber}`;
 
   return (
