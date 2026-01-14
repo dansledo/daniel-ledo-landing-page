@@ -246,43 +246,43 @@ export default function Home() {
               />
               {/* Text overlay - Desktop positioning */}
               <div className="hidden lg:flex absolute top-[8%] left-[4%] w-[52%] h-[58%] p-6 items-start">
-                <ul className="space-y-2 text-[#051412] text-sm">
+                <ul className="space-y-2 text-[#051412] text-sm lg:text-base">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span className="font-semibold">Perde muito tempo tentando decifrar configurações complexas.</span>
+                    <span className="font-semibold leading-relaxed">Perde muito tempo tentando decifrar configurações complexas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span className="font-semibold">Fica confuso ao analisar as métricas das plataformas.</span>
+                    <span className="font-semibold leading-relaxed">Fica confuso ao analisar as métricas das plataformas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span className="font-semibold">Não sabe muito bem como otimizar as campanhas.</span>
+                    <span className="font-semibold leading-relaxed">Não sabe muito bem como otimizar as campanhas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span className="font-semibold">Acaba perdendo performance ao fazer alterações nas campanhas.</span>
+                    <span className="font-semibold leading-relaxed">Acaba perdendo performance ao fazer alterações nas campanhas.</span>
                   </li>
                 </ul>
               </div>
               {/* Text overlay - Mobile positioning */}
               <div className="lg:hidden absolute top-[4%] left-[6%] w-[88%] h-[42%] p-4 flex items-start">
-                <ul className="space-y-2 text-[#051412] text-xs">
+                <ul className="space-y-2 text-[#051412] text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Perde muito tempo tentando decifrar configurações complexas.</span>
+                    <span className="font-semibold leading-relaxed">Perde muito tempo tentando decifrar configurações complexas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Fica confuso ao analisar as métricas das plataformas.</span>
+                    <span className="font-semibold leading-relaxed">Fica confuso ao analisar as métricas das plataformas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Não sabe muito bem como otimizar as campanhas.</span>
+                    <span className="font-semibold leading-relaxed">Não sabe muito bem como otimizar as campanhas.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
-                    <span>Acaba perdendo performance ao fazer alterações nas campanhas.</span>
+                    <span className="font-semibold leading-relaxed">Acaba perdendo performance ao fazer alterações nas campanhas.</span>
                   </li>
                 </ul>
               </div>
