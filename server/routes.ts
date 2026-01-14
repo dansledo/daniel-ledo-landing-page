@@ -24,6 +24,31 @@ export async function registerRoutes(
     },
   });
 
+  const SENDMAIL_TIMEOUT_MS = parseInt(process.env.SMTP_TIMEOUT_MS || "15000", 10);
+
+  async function sendMailWithTimeout<T>(
+    promise: Promise<T>,
+    timeoutMs = SENDMAIL_TIMEOUT_MS,
+  ): Promise<T> {
+    let timeoutId: NodeJS.Timeout | undefined;
+
+    const timeoutPromise = new Promise<T>((_, reject) => {
+      timeoutId = setTimeout(
+        () => reject(new Error(`Timeout ao enviar email (${timeoutMs}ms)`)),
+        timeoutMs,
+      );
+    });
+
+    try {
+      const result = await Promise.race([promise, timeoutPromise]);
+      return result;
+    } finally {
+      if (timeoutId) {
+        clearTimeout(timeoutId);
+      }
+    }
+  }
+
   // Function to create HTML email template
   function createEmailTemplate(formData: {
     name: string;
@@ -132,6 +157,14 @@ export async function registerRoutes(
         });
       }
 
+      const { user, pass } = transporter.options.auth ?? {};
+      if (!user || !pass) {
+        return res.status(500).json({
+          success: false,
+          message: "Envio desabilitado: configure SMTP_USER e SMTP_PASS.",
+        });
+      }
+
       // Create email HTML
       const htmlContent = createEmailTemplate({
         name,
@@ -161,7 +194,7 @@ Não esqueça de entrar em contato com o cliente!
       };
 
       // Send email
-      await transporter.sendMail(mailOptions);
+      await sendMailWithTimeout(transporter.sendMail(mailOptions));
 
       res.json({
         success: true,

@@ -65,6 +65,9 @@ export default function Home() {
     setIsSubmitting(true);
     setSubmitMessage("");
 
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 12000);
+
     try {
       const response = await fetch("/api/send-email", {
         method: "POST",
@@ -72,11 +75,12 @@ export default function Home() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify(formData),
+        signal: controller.signal,
       });
 
-      const data = await response.json();
+      const data = await response.json().catch(() => undefined);
 
-      if (data.success) {
+      if (response.ok && data?.success) {
         setSubmitMessage("Formulário enviado com sucesso! Entraremos em contato em breve.");
         // Reset form
         setFormData({
@@ -87,11 +91,18 @@ export default function Home() {
           traffic: ""
         });
       } else {
-        setSubmitMessage(data.message || "Erro ao enviar formulário. Tente novamente.");
+        setSubmitMessage(
+          data?.message || "Erro ao enviar formulário. Tente novamente.",
+        );
       }
     } catch (error) {
-      setSubmitMessage("Erro ao enviar formulário. Verifique sua conexão e tente novamente.");
+      if ((error as DOMException)?.name === "AbortError") {
+        setSubmitMessage("Tempo esgotado ao enviar. Tente novamente em instantes.");
+      } else {
+        setSubmitMessage("Erro ao enviar formulário. Verifique sua conexão e tente novamente.");
+      }
     } finally {
+      clearTimeout(timeoutId);
       setIsSubmitting(false);
     }
   };
@@ -482,7 +493,10 @@ export default function Home() {
             <p className="text-xl lg:text-2xl text-[#051412] italic mb-1">
               Quem é
             </p>
-            <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[120px] font-extrabold text-[#051412] tracking-tighter leading-[0.95]">
+            <h2 
+              className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[120px] font-extrabold text-[#051412] tracking-tighter leading-[0.95] daniel-heading"
+              style={{ fontFamily: 'Degular, Plus Jakarta Sans, Inter, sans-serif' }}
+            >
               Daniel Ledo?
             </h2>
           </div>
@@ -491,7 +505,12 @@ export default function Home() {
             {/* Left - Text Content */}
             <div className="space-y-5 text-[#051412]">
               <p className="text-base lg:text-lg leading-relaxed">
-                <span className="font-semibold">Prazer, eu sou o Daniel Ledo. Tenho 27 anos, sou de São Paulo e trabalho como gestor de tráfego especializado em Google Ads e Meta Ads.</span> Ao longo da minha trajetória já investi mais de 10 milhões de reais em tráfego pago.
+                <span className="font-semibold">
+                  Prazer, eu sou o Daniel Ledo. Tenho 27 anos, sou de São Paulo e trabalho como gestor de tráfego especializado em Google Ads e Meta Ads.
+                </span>{" "}
+                <span className="font-semibold">
+                  Ao longo da minha trajetória já investi mais de 10 milhões de reais em tráfego pago.
+                </span>
               </p>
               
               <p className="text-base lg:text-lg leading-relaxed">

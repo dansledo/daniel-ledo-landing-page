@@ -6,54 +6,31 @@
 @source "index.html";
 
 @import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
+/* Fontes Degular auto-hospedadas em /public (Vite serve em /) */
 @font-face {
   font-family: 'Degular';
-  src: url('https://fonts.cdnfonts.com/s/28935/Degular-Regular.woff') format('woff');
-  font-weight: 400;
+  src: url('/Degular-Light.otf') format('opentype');
+  font-weight: 300;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Degular';
-  src: url('https://fonts.cdnfonts.com/s/28935/Degular-Medium.woff') format('woff');
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Degular';
-  src: url('https://fonts.cdnfonts.com/s/28935/Degular-Semibold.woff') format('woff');
+  src: url('/Degular-Semibold.otf') format('opentype');
   font-weight: 600;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Degular';
-  src: url('https://fonts.cdnfonts.com/s/28935/Degular-Bold.woff') format('woff');
+  src: url('/Degular-Bold.otf') format('opentype');
   font-weight: 700;
   font-style: normal;
-}
-
-@font-face {
-  font-family: 'Degular';
-  src: url('https://fonts.cdnfonts.com/s/28935/Degular-Black.woff') format('woff');
-  font-weight: 800;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Degular';
-  src: url('https://fonts.cdnfonts.com/s/28935/Degular-RegularItalic.woff') format('woff');
-  font-weight: 400;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Degular';
-  src: url('https://fonts.cdnfonts.com/s/28935/Degular-BoldItalic.woff') format('woff');
-  font-weight: 700;
-  font-style: italic;
+  font-display: swap;
 }
 
 @custom-variant dark (&:is(.dark *));
@@ -111,7 +88,7 @@
   --input: 60 5% 85%;
   --ring: 70 90% 59%;
 
-  --font-sans: 'Degular', 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: Menlo, monospace;
   --radius: 0.5rem;
@@ -123,7 +100,7 @@
   }
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    font-family: 'Degular', 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
   }
 }
 
@@ -166,4 +143,17 @@ html {
 
 .x-icon {
   color: #EF4444;
+}
+
+/* Ajuste específico para o título "Daniel Ledo?" */
+.daniel-heading {
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.92;
+}
+
+@media (orientation: landscape) {
+  .daniel-heading {
+    font-size: clamp(4rem, 11vw, 8.5rem);
+    line-height: 0.9;
+  }
 }
