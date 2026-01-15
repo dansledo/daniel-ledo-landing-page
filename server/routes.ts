@@ -14,13 +14,24 @@ export async function registerRoutes(
   // e.g. storage.insertUser(user) or storage.getUserByUsername(username)
 
   // Configure nodemailer transporter
+  const smtpUser = process.env.SMTP_USER || "";
+  const smtpPassRaw = process.env.SMTP_PASS || "";
+  // Gmail "App Password" costuma ser exibida com espaços (xxxx xxxx xxxx xxxx),
+  // mas o valor real geralmente é sem espaços. Normalizamos apenas nesse caso.
+  const isSpacedGmailAppPassword = /^[a-z0-9]{4}(\s+[a-z0-9]{4}){3}$/i.test(
+    smtpPassRaw,
+  );
+  const smtpPass = isSpacedGmailAppPassword
+    ? smtpPassRaw.replace(/\s+/g, "")
+    : smtpPassRaw;
+
   const transporter = nodemailer.createTransport({
     host: process.env.SMTP_HOST || "smtp.gmail.com",
     port: parseInt(process.env.SMTP_PORT || "587"),
     secure: process.env.SMTP_SECURE === "true", // true for 465, false for other ports
     auth: {
-      user: process.env.SMTP_USER || "",
-      pass: process.env.SMTP_PASS || "",
+      user: smtpUser,
+      pass: smtpPass,
     },
   });
 

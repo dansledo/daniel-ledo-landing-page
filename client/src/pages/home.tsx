@@ -266,7 +266,7 @@ export default function Home() {
                 </ul>
               </div>
               {/* Text overlay - Mobile positioning */}
-              <div className="lg:hidden absolute top-[2.5%] left-[6%] w-[88%] h-[42%] p-4 flex items-start">
+              <div className="lg:hidden absolute top-[1.5%] left-[6%] w-[88%] h-[42%] p-4 flex items-start">
                 <ul className="space-y-2 text-[#051412] text-sm">
                   <li className="flex items-start gap-2">
                     <span className="font-bold mt-0.5">•</span>
