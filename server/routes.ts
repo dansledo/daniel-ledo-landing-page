@@ -2,6 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import nodemailer from "nodemailer";
+import dotenv from "dotenv";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -13,27 +14,46 @@ export async function registerRoutes(
   // use storage to perform CRUD operations on the storage interface
   // e.g. storage.insertUser(user) or storage.getUserByUsername(username)
 
-  // Configure nodemailer transporter
-  const smtpUser = process.env.SMTP_USER || "";
-  const smtpPassRaw = process.env.SMTP_PASS || "";
-  // Gmail "App Password" costuma ser exibida com espaços (xxxx xxxx xxxx xxxx),
-  // mas o valor real geralmente é sem espaços. Normalizamos apenas nesse caso.
-  const isSpacedGmailAppPassword = /^[a-z0-9]{4}(\s+[a-z0-9]{4}){3}$/i.test(
-    smtpPassRaw,
-  );
-  const smtpPass = isSpacedGmailAppPassword
-    ? smtpPassRaw.replace(/\s+/g, "")
-    : smtpPassRaw;
+  function getEmailEnv() {
+    // Recarrega .env (útil em dev quando você edita o arquivo sem reiniciar o servidor).
+    // Não sobrescreve variáveis já presentes no ambiente.
+    dotenv.config({ override: false });
 
-  const transporter = nodemailer.createTransport({
-    host: process.env.SMTP_HOST || "smtp.gmail.com",
-    port: parseInt(process.env.SMTP_PORT || "587"),
-    secure: process.env.SMTP_SECURE === "true", // true for 465, false for other ports
-    auth: {
-      user: smtpUser,
-      pass: smtpPass,
-    },
-  });
+    const smtpUser = process.env.SMTP_USER || "";
+    const smtpPassRaw = process.env.SMTP_PASS || "";
+
+    // Gmail "App Password" às vezes é colada com espaços (xxxx xxxx xxxx xxxx).
+    const isSpacedGmailAppPassword = /^[a-z0-9]{4}(\s+[a-z0-9]{4}){3}$/i.test(
+      smtpPassRaw,
+    );
+    const smtpPass = isSpacedGmailAppPassword
+      ? smtpPassRaw.replace(/\s+/g, "")
+      : smtpPassRaw;
+
+    const smtpHost = process.env.SMTP_HOST || "smtp.gmail.com";
+    const smtpPort = parseInt(process.env.SMTP_PORT || "587", 10);
+    const smtpSecure = process.env.SMTP_SECURE === "true"; // true for 465, false for other ports
+
+    // Permite customizar destino sem alterar código
+    const mailFrom = process.env.CONTACT_FROM || smtpUser;
+    const mailTo = process.env.CONTACT_TO || smtpUser;
+
+    return { smtpUser, smtpPass, smtpHost, smtpPort, smtpSecure, mailFrom, mailTo };
+  }
+
+  function createTransporterFromEnv() {
+    const { smtpUser, smtpPass, smtpHost, smtpPort, smtpSecure } = getEmailEnv();
+
+    return nodemailer.createTransport({
+      host: smtpHost,
+      port: smtpPort,
+      secure: smtpSecure,
+      auth: {
+        user: smtpUser,
+        pass: smtpPass,
+      },
+    });
+  }
 
   const SENDMAIL_TIMEOUT_MS = parseInt(process.env.SMTP_TIMEOUT_MS || "15000", 10);
 
@@ -156,6 +176,18 @@ export async function registerRoutes(
   }
 
   // API route to send email
+  app.get("/api/email-config", (_req, res) => {
+    const { smtpHost, smtpPort, smtpSecure, smtpUser, smtpPass } = getEmailEnv();
+    res.json({
+      smtpHost,
+      smtpPort,
+      smtpSecure,
+      hasSmtpUser: Boolean(smtpUser),
+      hasSmtpPass: Boolean(smtpPass),
+      smtpPassLength: smtpPass ? smtpPass.length : 0,
+    });
+  });
+
   app.post("/api/send-email", async (req, res) => {
     try {
       const { name, email, phone, business, traffic } = req.body;
@@ -168,8 +200,16 @@ export async function registerRoutes(
         });
       }
 
+      const transporter = createTransporterFromEnv();
+      const { smtpUser, smtpPass, mailFrom, mailTo } = getEmailEnv();
       const { user, pass } = transporter.options.auth ?? {};
       if (!user || !pass) {
+        return res.status(500).json({
+          success: false,
+          message: "Envio desabilitado: configure SMTP_USER e SMTP_PASS.",
+        });
+      }
+      if (!smtpUser || !smtpPass) {
         return res.status(500).json({
           success: false,
           message: "Envio desabilitado: configure SMTP_USER e SMTP_PASS.",
@@ -187,8 +227,8 @@ export async function registerRoutes(
 
       // Email options
       const mailOptions = {
-        from: "gestor@dansledo.site",
-        to: "gestor@dansledo.site",
+        from: mailFrom,
+        to: mailTo,
         subject: `Novo Formulário de Contato - ${name}`,
         html: htmlContent,
         text: `
@@ -213,9 +253,20 @@ Não esqueça de entrar em contato com o cliente!
       });
     } catch (error: any) {
       console.error("Erro ao enviar email:", error);
+
+      const responseCode = error?.responseCode;
+      const code = error?.code;
+      const isAuthError =
+        code === "EAUTH" ||
+        responseCode === 535 ||
+        /username and password not accepted/i.test(String(error?.message || "")) ||
+        /badcredentials/i.test(String(error?.message || ""));
+
       res.status(500).json({
         success: false,
-        message: "Erro ao enviar email. Tente novamente mais tarde.",
+        message: isAuthError
+          ? "Falha de autenticação no SMTP (credenciais recusadas). Confira se o SMTP_USER é exatamente a conta do Google que gerou a senha de app (não um alias), e se o SMTP_PASS é uma senha de app válida."
+          : "Erro ao enviar email. Tente novamente mais tarde.",
         error: process.env.NODE_ENV === "development" ? error.message : undefined,
       });
     }
