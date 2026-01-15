@@ -122,7 +122,7 @@ export default function Home() {
         <div className="relative max-w-7xl mx-auto px-6 lg:px-8 xl:px-12 py-12 lg:py-16 xl:py-20">
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8">
             {/* Text Content */}
-            <div className="z-10 text-left flex-shrink-0 lg:pl-0">
+            <div className="z-10 text-center lg:text-left flex-shrink-0 lg:pl-0">
               <h1 className="text-3xl lg:text-4xl xl:text-5xl font-extrabold text-[#051412] leading-[1.12] mb-5 lg:mb-6 italic">
                 Venda mais todos<br />
                 os dias com anúncios<br />
@@ -130,13 +130,13 @@ export default function Home() {
                 funcionam
               </h1>
               
-              <p className="text-base lg:text-lg text-[#051412] mb-6 lg:mb-8 max-w-sm italic leading-relaxed">
+              <p className="text-base lg:text-lg text-[#051412] mb-6 lg:mb-8 max-w-sm mx-auto lg:mx-0 italic leading-relaxed">
                 Transforme seu investimento<br />
                 em anúncios em faturamento<br />
                 real, <span className="font-bold not-italic underline decoration-[#051412] underline-offset-4">sem desperdício de dinheiro.</span>
               </p>
               
-              <div className="text-left">
+              <div className="text-center lg:text-left">
                 <a 
                   href="#formulario"
                   data-testid="button-hero-cta"
@@ -172,7 +172,7 @@ export default function Home() {
                 <span className="italic text-[#051412]">resultados?</span>
               </h2>
               
-              <p className="text-sm lg:text-base text-[#051412] leading-relaxed max-w-[300px]">
+              <p className="text-sm lg:text-base text-[#051412] leading-relaxed max-w-[300px] mx-auto lg:mx-0">
                 Se você já investiu em campanhas online e não viu retorno, sabe como isso é frustrante. Muitos negócios{" "}
                 <span className="underline decoration-[#051412] underline-offset-2">enfrentam os mesmos desafios...</span>
               </p>
@@ -316,7 +316,7 @@ export default function Home() {
                 sem desperdiçar dinheiro?
               </p>
               
-              <p className="text-sm lg:text-base leading-relaxed max-w-[380px] text-[#ffffff]">
+              <p className="text-sm lg:text-base leading-relaxed max-w-[380px] mx-auto lg:mx-0 text-[#ffffff]">
                 Você não precisa mais desperdiçar dinheiro e tempo tentando adivinhar como gerenciar seus anúncios. Eu cuido de cada detalhe das suas campanhas, aplicando visão estratégica e otimizações contínuas para transformar seu investimento em leads qualificados e faturamento real.
               </p>
             </div>
@@ -325,7 +325,7 @@ export default function Home() {
             <div>
               <div className="grid grid-cols-2 gap-x-8 gap-y-10">
                 {/* Icon 1 - Handshake */}
-                <div className="flex flex-col items-start">
+                <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
                   <div className="mb-3">
                     <img 
                       src="/icon_campanhas.png" 
@@ -339,7 +339,7 @@ export default function Home() {
                 </div>
                 
                 {/* Icon 2 - Money chart */}
-                <div className="flex flex-col items-start">
+                <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
                   <div className="mb-3">
                     <img 
                       src="/icon_orcamento.png" 
@@ -353,7 +353,7 @@ export default function Home() {
                 </div>
                 
                 {/* Icon 3 - Optimize campaigns */}
-                <div className="flex flex-col items-start">
+                <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
                   <div className="mb-3">
                     <img 
                       src="/icon_otimizo.png" 
@@ -367,7 +367,7 @@ export default function Home() {
                 </div>
                 
                 {/* Icon 4 - Vision/Eye */}
-                <div className="flex flex-col items-start">
+                <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
                   <div className="mb-3">
                     <img 
                       src="/icon_gerencio.png" 
@@ -413,7 +413,7 @@ export default function Home() {
       {/* Testimonials Section */}
       <section className="pt-10 lg:pt-14 pb-16 lg:pb-20 px-6 lg:px-16 xl:px-20 bg-[#dfeaeb]">
         <div className="max-w-6xl mx-auto">
-          <div className="text-left mb-10 lg:mb-12">
+          <div className="text-center lg:text-left mb-10 lg:mb-12">
             <p className="text-base lg:text-lg text-[#051412] mb-0 italic">
               Como eu sempre digo:
             </p>
@@ -428,10 +428,10 @@ export default function Home() {
           
           <div className="grid md:grid-cols-2 gap-12 md:gap-8 lg:gap-12">
             {/* Testimonial 1 */}
-            <div>
+            <div className="text-center lg:text-left">
               {/* Video Placeholder - 9:16 aspect ratio */}
               <div 
-                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6 overflow-hidden"
+                className="w-full aspect-[9/16] max-w-[280px] mx-auto lg:mx-0 bg-[#5a6565] mb-6 overflow-hidden"
                 data-testid="video-testimonial-1"
               >
                 <iframe 
@@ -450,16 +450,16 @@ export default function Home() {
                 Daniel Penisi - Agência ZH8
               </h4>
               
-              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px] mb-8 md:mb-0">
+              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px] mx-auto lg:mx-0 mb-8 md:mb-0">
                 A Agência ZH8 é uma agência 360° que oferece soluções completas em publicidade, com foco principal na criação e montagem de estandes para feiras e eventos, ajudando marcas a se destacarem e atraírem mais clientes.
               </p>
             </div>
             
             {/* Testimonial 2 */}
-            <div>
+            <div className="text-center lg:text-left">
               {/* Video Placeholder - 9:16 aspect ratio */}
               <div 
-                className="w-full aspect-[9/16] max-w-[280px] bg-[#5a6565] mb-6 overflow-hidden"
+                className="w-full aspect-[9/16] max-w-[280px] mx-auto lg:mx-0 bg-[#5a6565] mb-6 overflow-hidden"
                 data-testid="video-testimonial-2"
               >
                 <iframe 
@@ -478,7 +478,7 @@ export default function Home() {
                 Jorge Santos - Jorge Design
               </h4>
               
-              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px]">
+              <p className="text-[#051412] leading-relaxed text-sm lg:text-base max-w-[320px] mx-auto lg:mx-0">
                 Jorge assina identidades visuais para eventos presenciais, do conceito ao key visual, sinalização e materiais, tudo alinhado para sua marca se destacar no dia e permanecer na memória.
               </p>
             </div>

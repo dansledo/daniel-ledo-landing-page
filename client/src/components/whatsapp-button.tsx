@@ -1,6 +1,7 @@
 export function WhatsAppButton() {
   const phoneNumber = "5511981794423"; // +55 11 98179-4423 sem formatação
-  const whatsappUrl = `https://wa.me/${phoneNumber}`;
+  const message = "Olá! Gostaria de saber mais sobre os serviços de tráfego pago! 🙂";
+  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
   return (
     <a

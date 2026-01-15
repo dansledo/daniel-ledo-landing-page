@@ -157,3 +157,16 @@ html {
     line-height: 0.9;
   }
 }
+
+/* Mobile: centraliza textos/títulos/botões (sem afetar desktop) */
+@media (max-width: 1023px) {
+  body {
+    text-align: center;
+  }
+
+  /* Mantém digitação em formulários com alinhamento natural */
+  input,
+  textarea {
+    text-align: left;
+  }
+}
