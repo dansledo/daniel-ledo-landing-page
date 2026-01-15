@@ -229,6 +229,7 @@ export async function registerRoutes(
       const mailOptions = {
         from: mailFrom,
         to: mailTo,
+        replyTo: email,
         subject: `Novo Formulário de Contato - ${name}`,
         html: htmlContent,
         text: `
