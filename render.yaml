@@ -15,6 +15,11 @@ services:
           type: web
           name: pixel-perfect
           property: port
+      # Resend (recomendado em produção)
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM
+        sync: false
       # SMTP / Email (configure os valores no Render Dashboard)
       - key: SMTP_HOST
         value: smtp.gmail.com

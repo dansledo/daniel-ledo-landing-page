@@ -3,6 +3,7 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import nodemailer from "nodemailer";
 import dotenv from "dotenv";
+import { Resend } from "resend";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -34,11 +35,24 @@ export async function registerRoutes(
     const smtpPort = parseInt(process.env.SMTP_PORT || "587", 10);
     const smtpSecure = process.env.SMTP_SECURE === "true"; // true for 465, false for other ports
 
+    const resendApiKey = process.env.RESEND_API_KEY || "";
+    const resendFrom = process.env.RESEND_FROM || "";
+
     // Permite customizar destino sem alterar código
     const mailFrom = process.env.CONTACT_FROM || smtpUser;
     const mailTo = process.env.CONTACT_TO || smtpUser;
 
-    return { smtpUser, smtpPass, smtpHost, smtpPort, smtpSecure, mailFrom, mailTo };
+    return {
+      smtpUser,
+      smtpPass,
+      smtpHost,
+      smtpPort,
+      smtpSecure,
+      resendApiKey,
+      resendFrom,
+      mailFrom,
+      mailTo,
+    };
   }
 
   function createTransporterFromEnv() {
@@ -182,14 +196,25 @@ export async function registerRoutes(
 
   // API route to send email
   app.get("/api/email-config", (_req, res) => {
-    const { smtpHost, smtpPort, smtpSecure, smtpUser, smtpPass } = getEmailEnv();
+    const {
+      smtpHost,
+      smtpPort,
+      smtpSecure,
+      smtpUser,
+      smtpPass,
+      resendApiKey,
+      resendFrom,
+    } = getEmailEnv();
     res.json({
+      provider: resendApiKey ? "resend" : "smtp",
       smtpHost,
       smtpPort,
       smtpSecure,
       hasSmtpUser: Boolean(smtpUser),
       hasSmtpPass: Boolean(smtpPass),
       smtpPassLength: smtpPass ? smtpPass.length : 0,
+      hasResendApiKey: Boolean(resendApiKey),
+      hasResendFrom: Boolean(resendFrom),
     });
   });
 
@@ -220,21 +245,8 @@ export async function registerRoutes(
         });
       }
 
-      const transporter = createTransporterFromEnv();
-      const { smtpUser, smtpPass, mailFrom, mailTo } = getEmailEnv();
-      const { user, pass } = transporter.options.auth ?? {};
-      if (!user || !pass) {
-        return res.status(500).json({
-          success: false,
-          message: "Envio desabilitado: configure SMTP_USER e SMTP_PASS.",
-        });
-      }
-      if (!smtpUser || !smtpPass) {
-        return res.status(500).json({
-          success: false,
-          message: "Envio desabilitado: configure SMTP_USER e SMTP_PASS.",
-        });
-      }
+      const { resendApiKey, resendFrom, mailFrom, mailTo, smtpUser, smtpPass } =
+        getEmailEnv();
 
       // Create email HTML
       const htmlContent = createEmailTemplate({
@@ -265,35 +277,71 @@ Não esqueça de entrar em contato com o cliente!
         `.trim(),
       };
 
-      // Send email (com fallback para Gmail: 587 STARTTLS -> 465 SSL)
-      try {
-        await sendMailWithTimeout(transporter.sendMail(mailOptions));
-      } catch (err: any) {
-        const { smtpHost, smtpPort, smtpSecure } = getEmailEnv();
-        const isGmail = /gmail\.com$/i.test(smtpHost) || /smtp\.gmail\.com$/i.test(smtpHost);
-
-        const shouldTryGmail465 =
-          isGmail &&
-          smtpPort === 587 &&
-          smtpSecure === false &&
-          isConnectivityError(err);
-
-        if (!shouldTryGmail465) {
-          throw err;
+      // Preferir Resend (API HTTP) quando configurado — evita bloqueios de SMTP no Render.
+      if (resendApiKey) {
+        if (!resendFrom) {
+          return res.status(500).json({
+            success: false,
+            message:
+              "Envio desabilitado: configure RESEND_FROM (remetente verificado no Resend).",
+          });
         }
 
-        const transportTimeoutMs = parseInt(process.env.SMTP_TIMEOUT_MS || "15000", 10);
-        const gmail465 = nodemailer.createTransport({
-          host: smtpHost,
-          port: 465,
-          secure: true,
-          connectionTimeout: transportTimeoutMs,
-          greetingTimeout: transportTimeoutMs,
-          socketTimeout: transportTimeoutMs,
-          auth: { user: smtpUser, pass: smtpPass },
-        });
+        const resend = new Resend(resendApiKey);
+        const from = resendFrom;
+        const to = mailTo;
 
-        await sendMailWithTimeout(gmail465.sendMail(mailOptions));
+        await resend.emails.send({
+          from,
+          to,
+          replyTo: email,
+          subject: mailOptions.subject,
+          html: mailOptions.html,
+          text: mailOptions.text,
+        });
+      } else {
+        // Fallback SMTP
+        const transporter = createTransporterFromEnv();
+        const { user, pass } = transporter.options.auth ?? {};
+        if (!user || !pass || !smtpUser || !smtpPass) {
+          return res.status(500).json({
+            success: false,
+            message:
+              "Envio desabilitado: configure RESEND_API_KEY/RESEND_FROM (recomendado) ou SMTP_USER e SMTP_PASS.",
+          });
+        }
+
+        // Send email (com fallback para Gmail: 587 STARTTLS -> 465 SSL)
+        try {
+          await sendMailWithTimeout(transporter.sendMail(mailOptions));
+        } catch (err: any) {
+          const { smtpHost, smtpPort, smtpSecure } = getEmailEnv();
+          const isGmail =
+            /gmail\.com$/i.test(smtpHost) || /smtp\.gmail\.com$/i.test(smtpHost);
+
+          const shouldTryGmail465 =
+            isGmail &&
+            smtpPort === 587 &&
+            smtpSecure === false &&
+            isConnectivityError(err);
+
+          if (!shouldTryGmail465) {
+            throw err;
+          }
+
+          const transportTimeoutMs = parseInt(process.env.SMTP_TIMEOUT_MS || "15000", 10);
+          const gmail465 = nodemailer.createTransport({
+            host: smtpHost,
+            port: 465,
+            secure: true,
+            connectionTimeout: transportTimeoutMs,
+            greetingTimeout: transportTimeoutMs,
+            socketTimeout: transportTimeoutMs,
+            auth: { user: smtpUser, pass: smtpPass },
+          });
+
+          await sendMailWithTimeout(gmail465.sendMail(mailOptions));
+        }
       }
 
       res.json({
@@ -311,11 +359,17 @@ Não esqueça de entrar em contato com o cliente!
         /username and password not accepted/i.test(String(error?.message || "")) ||
         /badcredentials/i.test(String(error?.message || ""));
       const isSmtpConnectivityError = isConnectivityError(error);
+      const isResendAuthError =
+        /unauthorized/i.test(String(error?.message || "")) ||
+        /api key/i.test(String(error?.message || "")) ||
+        /invalid.*key/i.test(String(error?.message || ""));
 
       res.status(500).json({
         success: false,
         message: isAuthError
           ? "Falha de autenticação no SMTP (credenciais recusadas). Confira se o SMTP_USER é exatamente a conta do Google que gerou a senha de app (não um alias), e se o SMTP_PASS é uma senha de app válida."
+          : isResendAuthError
+            ? "Falha ao autenticar no Resend. Confira se RESEND_API_KEY está correto e ativo."
           : isSmtpConnectivityError
             ? "Não consegui conectar no servidor SMTP a partir do servidor (timeout/rede). Em alguns provedores (incl. Render), conexões SMTP (587/465) podem ser bloqueadas. Recomendo usar um serviço de email via API (ex.: Resend/SendGrid/Mailgun) ou mudar o SMTP para um relay permitido."
           : "Erro ao enviar email. Tente novamente mais tarde.",
