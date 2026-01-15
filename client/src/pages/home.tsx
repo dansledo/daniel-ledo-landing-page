@@ -66,7 +66,8 @@ export default function Home() {
     setSubmitMessage("");
 
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 12000);
+    // Em produção, o backend pode levar mais tempo (ex.: tentativa SMTP + fallback).
+    const timeoutId = setTimeout(() => controller.abort(), 25000);
 
     try {
       const response = await fetch("/api/send-email", {

@@ -43,11 +43,16 @@ export async function registerRoutes(
 
   function createTransporterFromEnv() {
     const { smtpUser, smtpPass, smtpHost, smtpPort, smtpSecure } = getEmailEnv();
+    const transportTimeoutMs = parseInt(process.env.SMTP_TIMEOUT_MS || "15000", 10);
 
     return nodemailer.createTransport({
       host: smtpHost,
       port: smtpPort,
       secure: smtpSecure,
+      // Evita ficar "pendurado" em produção (ex.: provedor bloqueia SMTP)
+      connectionTimeout: transportTimeoutMs,
+      greetingTimeout: transportTimeoutMs,
+      socketTimeout: transportTimeoutMs,
       auth: {
         user: smtpUser,
         pass: smtpPass,
@@ -188,6 +193,21 @@ export async function registerRoutes(
     });
   });
 
+  function isConnectivityError(err: any) {
+    const code = err?.code;
+    const msg = String(err?.message || "");
+    return (
+      code === "ETIMEDOUT" ||
+      code === "ESOCKET" ||
+      code === "ECONNREFUSED" ||
+      code === "ECONNRESET" ||
+      code === "EHOSTUNREACH" ||
+      code === "ENETUNREACH" ||
+      code === "EAI_AGAIN" ||
+      /timeout/i.test(msg)
+    );
+  }
+
   app.post("/api/send-email", async (req, res) => {
     try {
       const { name, email, phone, business, traffic } = req.body;
@@ -245,8 +265,36 @@ Não esqueça de entrar em contato com o cliente!
         `.trim(),
       };
 
-      // Send email
-      await sendMailWithTimeout(transporter.sendMail(mailOptions));
+      // Send email (com fallback para Gmail: 587 STARTTLS -> 465 SSL)
+      try {
+        await sendMailWithTimeout(transporter.sendMail(mailOptions));
+      } catch (err: any) {
+        const { smtpHost, smtpPort, smtpSecure } = getEmailEnv();
+        const isGmail = /gmail\.com$/i.test(smtpHost) || /smtp\.gmail\.com$/i.test(smtpHost);
+
+        const shouldTryGmail465 =
+          isGmail &&
+          smtpPort === 587 &&
+          smtpSecure === false &&
+          isConnectivityError(err);
+
+        if (!shouldTryGmail465) {
+          throw err;
+        }
+
+        const transportTimeoutMs = parseInt(process.env.SMTP_TIMEOUT_MS || "15000", 10);
+        const gmail465 = nodemailer.createTransport({
+          host: smtpHost,
+          port: 465,
+          secure: true,
+          connectionTimeout: transportTimeoutMs,
+          greetingTimeout: transportTimeoutMs,
+          socketTimeout: transportTimeoutMs,
+          auth: { user: smtpUser, pass: smtpPass },
+        });
+
+        await sendMailWithTimeout(gmail465.sendMail(mailOptions));
+      }
 
       res.json({
         success: true,
@@ -262,11 +310,14 @@ Não esqueça de entrar em contato com o cliente!
         responseCode === 535 ||
         /username and password not accepted/i.test(String(error?.message || "")) ||
         /badcredentials/i.test(String(error?.message || ""));
+      const isSmtpConnectivityError = isConnectivityError(error);
 
       res.status(500).json({
         success: false,
         message: isAuthError
           ? "Falha de autenticação no SMTP (credenciais recusadas). Confira se o SMTP_USER é exatamente a conta do Google que gerou a senha de app (não um alias), e se o SMTP_PASS é uma senha de app válida."
+          : isSmtpConnectivityError
+            ? "Não consegui conectar no servidor SMTP a partir do servidor (timeout/rede). Em alguns provedores (incl. Render), conexões SMTP (587/465) podem ser bloqueadas. Recomendo usar um serviço de email via API (ex.: Resend/SendGrid/Mailgun) ou mudar o SMTP para um relay permitido."
           : "Erro ao enviar email. Tente novamente mais tarde.",
         error: process.env.NODE_ENV === "development" ? error.message : undefined,
       });
